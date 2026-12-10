@@ -1,0 +1,10 @@
+TCGA-LUAD Final 4-Modality QC & Tumor-Only Integration Summary
+==============================================================
+Total union Case_IDs:              570
+CNV cases:                         519
+Mutation cases:                    559
+RNA-seq cases (all):               518
+RNA-seq cases (Group=Tumor):       517
+Clinical cases:                    518
+Complete all 4 modalities (Tumor): 506
+Harmonized matrix shape:           (506, 2021)
