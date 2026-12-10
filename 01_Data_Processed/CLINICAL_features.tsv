@@ -1,0 +1,519 @@
+Case_ID	demographic.age_at_index	demographic.days_to_birth	demographic.sex_at_birth	demographic.vital_status	demographic.days_to_death	demographic.age_is_obfuscated	cases.lost_to_followup	cases.days_to_consent	diagnoses.primary_diagnosis	diagnoses.ajcc_pathologic_stage	diagnoses.age_at_diagnosis	OS_time_days	OS_event	OS_time_status
+TCGA-05-4244	70.0	-25752.0	male	Alive		False		0.0	Adenocarcinoma, NOS	Stage IV	25752.0	0.0	0	Zero-day - review
+TCGA-05-4245	81.0	-29647.0	male	Alive		False	No	0.0	Adenocarcinoma, NOS	Stage IIIA	29647.0	730.0	0	Valid
+TCGA-05-4249	67.0	-24532.0	male	Alive		False	No	0.0	Adenocarcinoma, NOS	Stage IB	24532.0	1523.0	0	Valid
+TCGA-05-4250	79.0	-29068.0	female	Dead	121.0	False	No	0.0	Adenocarcinoma, NOS	Stage IIIA	29068.0	121.0	1	Valid
+TCGA-05-4382	68.0	-24868.0	male	Alive		False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IB	24868.0	607.0	0	Valid
+TCGA-05-4384	66.0	-24411.0	male	Alive		False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IIIA	24411.0	426.0	0	Valid
+TCGA-05-4389	70.0	-25660.0	male	Alive		False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IA	25660.0	1369.0	0	Valid
+TCGA-05-4390	58.0	-21430.0	female	Alive		False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IB	21430.0	1126.0	0	Valid
+TCGA-05-4395	76.0	-27971.0	male	Dead	0.0	False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IIIB	27971.0	0.0	1	Zero-day - review
+TCGA-05-4396	76.0	-28094.0	male	Dead	303.0	False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IIIB	28094.0	303.0	1	Valid
+TCGA-05-4397	65.0	-23833.0	male	Dead	731.0	False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IIB	23833.0	731.0	1	Valid
+TCGA-05-4398	47.0	-17471.0	female	Alive		False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IIIB	17471.0	1431.0	0	Valid
+TCGA-05-4402	56.0	-20819.0	female	Dead	244.0	False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IV	20819.0	244.0	1	Valid
+TCGA-05-4403	76.0	-27881.0	male	Alive		False		0.0	Adenocarcinoma with mixed subtypes	Stage IB	27881.0	578.0	0	Valid
+TCGA-05-4405	74.0	-27241.0	female	Alive		False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IB	27241.0	610.0	0	Valid
+TCGA-05-4410	62.0	-22888.0	male	Alive		False		0.0	Adenocarcinoma with mixed subtypes	Stage IB	22888.0	0.0	0	Zero-day - review
+TCGA-05-4415	57.0	-20880.0	male	Dead	91.0	False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IIIB	20880.0	91.0	1	Valid
+TCGA-05-4417	51.0	-18780.0	female	Alive		False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IB	18780.0	455.0	0	Valid
+TCGA-05-4418	69.0	-25417.0	male	Dead	274.0	False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IIIA	25417.0	274.0	1	Valid
+TCGA-05-4420	41.0	-15159.0	male	Alive		False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IB	15159.0	912.0	0	Valid
+TCGA-05-4422	68.0	-24837.0	male	Alive		False		0.0	Adenocarcinoma with mixed subtypes	Stage IB	24837.0	365.0	0	Valid
+TCGA-05-4424	70.0	-25689.0	male	Alive		False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IIB	25689.0	913.0	0	Valid
+TCGA-05-4425	70.0	-25902.0	female	Alive		False		0.0	Adenocarcinoma with mixed subtypes	Stage IV	25902.0	669.0	0	Valid
+TCGA-05-4426	71.0	-26084.0	male	Alive		False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IB	26084.0	791.0	0	Valid
+TCGA-05-4427	65.0	-23893.0	female	Alive		False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IIB	23893.0	791.0	0	Valid
+TCGA-05-4430	59.0	-21884.0	female	Alive		False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IB	21884.0	761.0	0	Valid
+TCGA-05-4432	66.0	-24350.0	male	Alive		False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IIB	24350.0	761.0	0	Valid
+TCGA-05-4433	82.0	-30194.0	male	Alive		False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IB	30194.0	730.0	0	Valid
+TCGA-05-4434	67.0	-24472.0	female	Dead	457.0	False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IV	24472.0	457.0	1	Valid
+TCGA-05-5420	67.0	-24472.0	male	Alive		False	No	31.0	Adenocarcinoma, NOS	Stage IIIA	24472.0	457.0	0	Valid
+TCGA-05-5423	65.0	-23863.0	male	Alive		False		123.0	Adenocarcinoma with mixed subtypes	Stage IIB	23863.0	151.0	0	Valid
+TCGA-05-5425	68.0	-25020.0	male	Alive		False	No	31.0	Adenocarcinoma with mixed subtypes	Stage IIB	25020.0	882.0	0	Valid
+TCGA-05-5428	57.0	-21061.0	male	Alive		False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IIA	21061.0	670.0	0	Valid
+TCGA-05-5429	60.0	-22066.0	male	Dead	275.0	False	No	30.0	Adenocarcinoma, NOS	Stage IIIA	22066.0	275.0	1	Valid
+TCGA-05-5715	69.0	-25383.0	female	Alive		False		62.0	Adenocarcinoma with mixed subtypes	Stage IB	25383.0	62.0	0	Valid
+TCGA-35-3615	57.0	-21076.0	male	Alive		False	Yes	0.0	Adenocarcinoma, NOS	Stage IB	21076.0	14.0	0	Valid
+TCGA-35-4122	69.0	-25491.0	male	Alive		False	Yes	28.0	Adenocarcinoma, NOS	Stage IA	25491.0	225.0	0	Valid
+TCGA-35-4123	38.0	-14064.0	male	Alive		False	Yes	-9.0	Adenocarcinoma, NOS	Stage IA	14064.0	182.0	0	Valid
+TCGA-35-5375	61.0	-22628.0	male	Alive		False	Yes	-3.0	Adenocarcinoma, NOS	Stage IIIA	22628.0	264.0	0	Valid
+TCGA-38-4625	66.0	-24241.0	female	Alive		False	Yes	0.0	Adenocarcinoma, NOS	Stage IB	24241.0	2973.0	0	Valid
+TCGA-38-4626	57.0	-20903.0	female	Alive		False	No	-36.0	Adenocarcinoma, NOS		20903.0	3674.0	0	Valid
+TCGA-38-4627	64.0	-23510.0	female	Dead	1147.0	False	No		Adenocarcinoma, NOS	Stage IIA	23510.0	1147.0	1	Valid
+TCGA-38-4628	65.0	-24057.0	female	Dead	1492.0	False	No		Adenocarcinoma, NOS	Stage IIB	24057.0	1492.0	1	Valid
+TCGA-38-4629	68.0	-25104.0	male	Dead	864.0	False	No		Adenocarcinoma, NOS	Stage IIB	25104.0	864.0	1	Valid
+TCGA-38-4630	75.0	-27667.0	female	Dead	1073.0	False	No		Papillary adenocarcinoma, NOS	Stage IB	27667.0	1073.0	1	Valid
+TCGA-38-4631	72.0	-26538.0	female	Dead	354.0	False	No		Adenocarcinoma, NOS	Stage IB	26538.0	354.0	1	Valid
+TCGA-38-4632	42.0	-15418.0	male	Dead	1357.0	False	No		Adenocarcinoma, NOS	Stage IV	15418.0	1357.0	1	Valid
+TCGA-38-6178	70.0	-25593.0	female	Alive		False		-6.0	Adenocarcinoma, NOS	Stage IIIA	25593.0	448.0	0	Valid
+TCGA-38-7271	72.0	-26440.0	female	Dead	800.0	False	No		Adenocarcinoma, NOS	Stage IA	26440.0	800.0	1	Valid
+TCGA-38-A44F	80.0	-29534.0	male	Alive		False	Yes	27.0	Acinar cell carcinoma	Stage IB	29534.0	133.0	0	Valid
+TCGA-44-2655	65.0	-23854.0	female	Alive		False	No	-5.0	Adenocarcinoma, NOS	Stage IA	23854.0	1324.0	0	Valid
+TCGA-44-2656	59.0	-21766.0	male	Alive		False	No	8.0	Adenocarcinoma, NOS	Stage IB	21766.0	1429.0	0	Valid
+TCGA-44-2657	74.0	-27298.0	female	Alive		False	No	0.0	Adenocarcinoma, NOS	Stage IB	27298.0	1351.0	0	Valid
+TCGA-44-2659	65.0	-23808.0	female	Alive		False	No	-48.0	Adenocarcinoma, NOS	Stage IIB	23808.0	1367.0	0	Valid
+TCGA-44-2661	69.0	-25313.0	female	Alive		False	No	-2.0	Adenocarcinoma, NOS	Stage IA	25313.0	1159.0	0	Valid
+TCGA-44-2662	65.0	-24014.0	male	Alive		False	No	-22.0	Adenocarcinoma, NOS	Stage IB	24014.0	1280.0	0	Valid
+TCGA-44-2665	55.0	-20349.0	female	Alive		False	No	19.0	Adenocarcinoma, NOS	Stage IIB	20349.0	1301.0	0	Valid
+TCGA-44-2666	43.0	-15970.0	male	Dead	97.0	False	No	-44.0	Adenocarcinoma, NOS	Stage IB	15970.0	97.0	1	Valid
+TCGA-44-2668	51.0	-18856.0	male	Dead	761.0	False	No	-22.0	Adenocarcinoma, NOS	Stage IB	18856.0	761.0	1	Valid
+TCGA-44-3396	74.0	-27073.0	female	Alive		False	No	25.0	Adenocarcinoma, NOS	Stage IIIA	27073.0	1130.0	0	Valid
+TCGA-44-3398	77.0	-28392.0	female	Alive		False	No	22.0	Adenocarcinoma, NOS	Stage IA	28392.0	1163.0	0	Valid
+TCGA-44-3917	33.0	-12179.0	female	Alive		False	No	92.0	Adenocarcinoma, NOS	Stage IB	12179.0	1183.0	0	Valid
+TCGA-44-3918	60.0	-22236.0	female	Alive		False	No	-13.0	Adenocarcinoma, NOS	Stage IA	22236.0	1036.0	0	Valid
+TCGA-44-3919	71.0	-26081.0	female	Dead	1026.0	False	No	-48.0	Adenocarcinoma, NOS	Stage IA	26081.0	1026.0	1	Valid
+TCGA-44-4112	60.0	-22106.0	female	Dead	808.0	False	No	14.0	Adenocarcinoma, NOS	Stage IB	22106.0	808.0	1	Valid
+TCGA-44-5643	53.0	-19426.0	male	Alive		False	No	39.0	Adenocarcinoma, NOS	Stage IIIA	19426.0	1013.0	0	Valid
+TCGA-44-5644	51.0	-18644.0	female	Alive		False	No	-13.0	Adenocarcinoma, NOS	Stage IB	18644.0	863.0	0	Valid
+TCGA-44-5645	61.0	-22471.0	female	Alive		False	No	0.0	Adenocarcinoma, NOS	Stage IA	22471.0	852.0	0	Valid
+TCGA-44-6144	58.0	-21283.0	male	Alive		False	No	-52.0	Adenocarcinoma, NOS	Stage IA	21283.0	723.0	0	Valid
+TCGA-44-6145	62.0	-22745.0	female	Alive		False	No	-2.0	Adenocarcinoma, NOS	Stage IA	22745.0	595.0	0	Valid
+TCGA-44-6146	64.0	-23378.0	male	Alive		False	No	-3.0	Mucinous adenocarcinoma	Stage IIB	23378.0	728.0	0	Valid
+TCGA-44-6147	67.0	-24631.0	female	Alive		False	No	86.0	Adenocarcinoma, NOS	Stage IA	24631.0	845.0	0	Valid
+TCGA-44-6148	60.0	-22138.0	male	Alive		False	No	0.0	Mucinous adenocarcinoma	Stage IA	22138.0	704.0	0	Valid
+TCGA-44-6774	56.0	-20462.0	female	Alive		False	No	36.0	Adenocarcinoma, NOS	Stage IIIA	20462.0	658.0	0	Valid
+TCGA-44-6775	72.0	-26415.0	female	Alive		False	No	27.0	Adenocarcinoma, NOS	Stage IB	26415.0	705.0	0	Valid
+TCGA-44-6776	60.0	-22150.0	female	Alive		False	No	39.0	Adenocarcinoma, NOS	Stage IA	22150.0	2616.0	0	Valid
+TCGA-44-6777	85.0	-31234.0	female	Dead	987.0	False	No	-27.0	Adenocarcinoma, NOS	Stage IB	31234.0	987.0	1	Valid
+TCGA-44-6778	59.0	-21725.0	male	Alive		False	No	-34.0	Adenocarcinoma, NOS	Stage IA	21725.0	1864.0	0	Valid
+TCGA-44-6779	50.0	-18469.0	female	Dead	500.0	False	No	14.0	Adenocarcinoma, NOS	Stage IIB	18469.0	500.0	1	Valid
+TCGA-44-7659	70.0	-25730.0	male	Alive		False	No	131.0	Adenocarcinoma, NOS	Stage IA	25730.0	691.0	0	Valid
+TCGA-44-7660	72.0	-26594.0	male	Alive		False	No	-20.0	Adenocarcinoma, NOS	Stage IB	26594.0	592.0	0	Valid
+TCGA-44-7661	69.0	-25483.0	female	Dead	557.0	False	No	35.0	Adenocarcinoma, NOS	Stage IB	25483.0	557.0	1	Valid
+TCGA-44-7662	61.0	-22543.0	male	Alive		False	No	0.0	Adenocarcinoma, NOS	Stage IB	22543.0	218.0	0	Valid
+TCGA-44-7667	49.0	-18062.0	female	Alive		False	No	21.0	Adenocarcinoma, NOS	Stage IIB	18062.0	1097.0	0	Valid
+TCGA-44-7669	59.0	-21893.0	male	Dead	574.0	False	No	40.0	Adenocarcinoma, NOS	Stage IIA	21893.0	574.0	1	Valid
+TCGA-44-7670	47.0	-17392.0	female	Alive		False	No	-2.0	Adenocarcinoma, NOS	Stage IIA	17392.0	882.0	0	Valid
+TCGA-44-7671	64.0	-23538.0	male	Alive		False	No	42.0	Adenocarcinoma with mixed subtypes	Stage IB	23538.0	889.0	0	Valid
+TCGA-44-7672	52.0	-19200.0	female	Alive		False	No	-1.0	Adenocarcinoma, NOS	Stage IA	19200.0	719.0	0	Valid
+TCGA-44-8117	54.0	-19855.0	female	Alive		False	No	28.0	Adenocarcinoma, NOS	Stage IB	19855.0	385.0	0	Valid
+TCGA-44-8119	73.0	-27003.0	male	Alive		False	No	-29.0	Adenocarcinoma, NOS	Stage IIB	27003.0	285.0	0	Valid
+TCGA-44-8120	58.0	-21188.0	male	Alive		False	No	29.0	Adenocarcinoma, NOS	Stage IB	21188.0	260.0	0	Valid
+TCGA-44-A479	73.0	-27024.0	female	Alive		False	No	13.0	Adenocarcinoma, NOS	Stage IB	27024.0	486.0	0	Valid
+TCGA-44-A47A	78.0	-28782.0	female	Alive		False	No	-27.0	Adenocarcinoma, NOS	Stage IB	28782.0	466.0	0	Valid
+TCGA-44-A47B	79.0	-28869.0	male	Alive		False	No	-7.0	Adenocarcinoma, NOS	Stage IB	28869.0	287.0	0	Valid
+TCGA-44-A47G	73.0	-26800.0	female	Alive		False	No	-5.0	Adenocarcinoma, NOS	Stage IA	26800.0	351.0	0	Valid
+TCGA-44-A4SS	73.0	-26991.0	male	Alive		False	No	-5.0	Adenocarcinoma, NOS	Stage IA	26991.0	415.0	0	Valid
+TCGA-44-A4SU	67.0	-24820.0	female	Dead	409.0	False	No	8.0	Adenocarcinoma, NOS	Stage IA	24820.0	409.0	1	Valid
+TCGA-49-4486	72.0	-26415.0	male	Dead	2318.0	False	No		Adenocarcinoma, NOS	Stage IA	26415.0	2318.0	1	Valid
+TCGA-49-4487	72.0	-26583.0	female	Dead	855.0	False	No		Adenocarcinoma, NOS	Stage IA	26583.0	855.0	1	Valid
+TCGA-49-4488	74.0	-27332.0	female	Dead	869.0	False	No		Adenocarcinoma, NOS	Stage IA	27332.0	869.0	1	Valid
+TCGA-49-4490	45.0	-16634.0	female	Dead	385.0	False	No		Adenocarcinoma, NOS	Stage IIIA	16634.0	385.0	1	Valid
+TCGA-49-4494	77.0	-28387.0	male	Dead	1081.0	False	No		Adenocarcinoma, NOS	Stage IIIA	28387.0	1081.0	1	Valid
+TCGA-49-4501	67.0	-24817.0	female	Dead	1421.0	False	No		Adenocarcinoma, NOS	Stage IB	24817.0	1421.0	1	Valid
+TCGA-49-4505	61.0	-22628.0	female	Dead	428.0	False	No		Adenocarcinoma, NOS	Stage IIB	22628.0	428.0	1	Valid
+TCGA-49-4506	68.0	-25132.0	female	Dead	999.0	False	No		Adenocarcinoma, NOS	Stage IIB	25132.0	999.0	1	Valid
+TCGA-49-4507	73.0	-26851.0	female	Dead	268.0	False	No		Adenocarcinoma, NOS	Stage IIIA	26851.0	268.0	1	Valid
+TCGA-49-4510	51.0	-18762.0	female	Dead	896.0	False	No		Adenocarcinoma, NOS	Stage IIB	18762.0	896.0	1	Valid
+TCGA-49-4512	69.0	-25502.0	female	Dead	905.0	False	No		Adenocarcinoma, NOS	Stage IIIA	25502.0	905.0	1	Valid
+TCGA-49-4514	79.0	-28908.0	female	Alive		False		-6.0	Papillary adenocarcinoma, NOS	Stage IA	28908.0	1700.0	0	Valid
+TCGA-49-6742	70.0	-25839.0	male	Dead	488.0	False	No	-10.0	Mucinous adenocarcinoma	Stage IIA	25839.0	488.0	1	Valid
+TCGA-49-6743	81.0	-29807.0	female	Alive		False	No	-2.0	Clear cell adenocarcinoma, NOS	Stage IIIA	29807.0	1621.0	0	Valid
+TCGA-49-6744	64.0	-23484.0	female	Alive		False	No	-11.0	Adenocarcinoma with mixed subtypes	Stage IIA	23484.0	1683.0	0	Valid
+TCGA-49-6745	82.0	-30133.0	male	Alive		False		-3.0	Papillary adenocarcinoma, NOS	Stage IIIA	30133.0	522.0	0	Valid
+TCGA-49-6761	68.0	-24849.0	female	Alive		False		0.0	Adenocarcinoma, NOS	Stage IIIA	24849.0	354.0	0	Valid
+TCGA-49-6767	46.0	-17108.0	female	Alive		False	No	-22.0	Adenocarcinoma, NOS	Stage IIB	17108.0	677.0	0	Valid
+TCGA-49-AAQV	63.0	-23370.0	female	Dead	677.0	False	No	-23.0	Adenocarcinoma with mixed subtypes	Stage II	23370.0	677.0	1	Valid
+TCGA-49-AAR0	57.0	-20932.0	male	Alive		False	No		Adenocarcinoma, NOS	Stage IA	20932.0	4765.0	0	Valid
+TCGA-49-AAR2	64.0	-23479.0	male	Alive		False	No		Acinar cell carcinoma	Stage IB	23479.0	2224.0	0	Valid
+TCGA-49-AAR3	69.0	-25469.0	male	Alive		False	No		Adenocarcinoma, NOS	Stage IIB	25469.0	1893.0	0	Valid
+TCGA-49-AAR4	51.0	-18939.0	male	Dead	879.0	False	No		Adenocarcinoma, NOS	Stage IIIA	18939.0	879.0	1	Valid
+TCGA-49-AAR9	61.0	-22510.0	male	Dead	260.0	False	No		Adenocarcinoma, NOS	Stage IIB	22510.0	260.0	1	Valid
+TCGA-49-AARE	51.0	-18893.0	female	Dead	1229.0	False	No		Adenocarcinoma, NOS	Stage IA	18893.0	1229.0	1	Valid
+TCGA-49-AARN	56.0	-20605.0	female	Dead	1135.0	False	No		Adenocarcinoma, NOS	Stage IA	20605.0	1135.0	1	Valid
+TCGA-49-AARO	39.0	-14527.0	female	Alive		False	No		Papillary adenocarcinoma, NOS	Stage IA	14527.0	3759.0	0	Valid
+TCGA-49-AARQ	41.0	-15065.0	female	Alive		False	No		Adenocarcinoma, NOS	Stage I	15065.0	6732.0	0	Valid
+TCGA-49-AARR	68.0	-24942.0	male	Alive		False	No		Adenocarcinoma, NOS	Stage IA	24942.0	4992.0	0	Valid
+TCGA-4B-A93V	52.0	-19035.0	female	Dead	300.0	False	No	0.0	Adenocarcinoma, NOS	Stage IA	19035.0	300.0	1	Valid
+TCGA-50-5044	72.0	-26567.0	female	Dead	624.0	False	No	3.0	Adenocarcinoma, NOS	Stage IIIB	26567.0	624.0	1	Valid
+TCGA-50-5045	57.0	-20961.0	female	Dead	2174.0	False	No	42.0	Adenocarcinoma, NOS		20961.0	2174.0	1	Valid
+TCGA-50-5049	70.0	-25577.0	male	Alive		False	No	-32.0	Adenocarcinoma, NOS	Stage IA	25577.0	3094.0	0	Valid
+TCGA-50-5051	42.0	-15585.0	female	Dead	478.0	False	No	-8.0	Adenocarcinoma, NOS	Stage IIIA	15585.0	478.0	1	Valid
+TCGA-50-5055	79.0	-28988.0	female	Dead	1830.0	False	No	-19.0	Adenocarcinoma with mixed subtypes	Stage IIA	28988.0	1830.0	1	Valid
+TCGA-50-5066	72.0	-26385.0	male	Alive		False	No	43.0	Adenocarcinoma with mixed subtypes	Stage IB	26385.0	1442.0	0	Valid
+TCGA-50-5068	59.0	-21728.0	female	Dead	1499.0	False	No	21.0	Adenocarcinoma, NOS	Stage IIB	21728.0	1499.0	1	Valid
+TCGA-50-5072	74.0	-27036.0	male	Dead	250.0	False	No	19.0	Adenocarcinoma, NOS	Stage IIIA	27036.0	250.0	1	Valid
+TCGA-50-5930	47.0	-17238.0	male	Dead	282.0	False	No		Adenocarcinoma with mixed subtypes	Stage IIIA	17238.0	282.0	1	Valid
+TCGA-50-5931	75.0	-27733.0	female	Dead	434.0	False	No		Adenocarcinoma, NOS	Stage IB	27733.0	434.0	1	Valid
+TCGA-50-5932	75.0	-27454.0	male	Dead	1235.0	False	No		Adenocarcinoma, NOS	Stage IIB	27454.0	1235.0	1	Valid
+TCGA-50-5933	72.0	-26377.0	male	Dead	2393.0	False	No		Adenocarcinoma, NOS	Stage IIIB	26377.0	2393.0	1	Valid
+TCGA-50-5935	86.0	-31610.0	female	Dead	653.0	False	No		Adenocarcinoma, NOS	Stage IA	31610.0	653.0	1	Valid
+TCGA-50-5936	58.0	-21238.0	male	Dead	257.0	False	No		Mucinous adenocarcinoma	Stage IIIA	21238.0	257.0	1	Valid
+TCGA-50-5939	85.0	-31236.0	male	Dead	460.0	False	No		Adenocarcinoma with mixed subtypes	Stage IB	31236.0	460.0	1	Valid
+TCGA-50-5941	55.0	-20350.0	female	Alive		False	No	-9.0	Adenocarcinoma, NOS	Stage IIIA	20350.0	1474.0	0	Valid
+TCGA-50-5942	67.0	-24781.0	female	Alive		False	No	29.0	Adenocarcinoma, NOS	Stage IA	24781.0	1847.0	0	Valid
+TCGA-50-5944	69.0	-25440.0	female	Alive		False	No	-19.0	Acinar cell carcinoma	Stage IA	25440.0	1750.0	0	Valid
+TCGA-50-5946	62.0	-22852.0	male	Alive		False	No	-4.0	Adenocarcinoma with mixed subtypes	Stage IA	22852.0	1617.0	0	Valid
+TCGA-50-6590	72.0	-26444.0	female	Dead	1288.0	False	No		Adenocarcinoma, NOS	Stage IB	26444.0	1288.0	1	Valid
+TCGA-50-6591	63.0	-23067.0	female	Dead	119.0	False	No		Adenocarcinoma, NOS	Stage IV	23067.0	119.0	1	Valid
+TCGA-50-6592	71.0	-26191.0	female	Dead	777.0	False	No		Adenocarcinoma, NOS	Stage IB	26191.0	777.0	1	Valid
+TCGA-50-6593	49.0	-18152.0	female	Dead	336.0	False	No		Adenocarcinoma with mixed subtypes	Stage IIIA	18152.0	336.0	1	Valid
+TCGA-50-6594	79.0	-28924.0	female	Dead	370.0	False	No		Adenocarcinoma, NOS	Stage IIIA	28924.0	370.0	1	Valid
+TCGA-50-6595	74.0	-27197.0	female	Dead	189.0	False	No		Adenocarcinoma, NOS	Stage IIIA	27197.0	189.0	1	Valid
+TCGA-50-6597	79.0	-29195.0	female	Dead	1268.0	False	No	14.0	Adenocarcinoma, NOS	Stage IB	29195.0	1268.0	1	Valid
+TCGA-50-6673	84.0	-30689.0	female	Dead	22.0	False	No		Adenocarcinoma, NOS	Stage I	30689.0	22.0	1	Valid
+TCGA-50-7109	60.0	-21979.0	male	Dead	308.0	False	No	-24.0	Adenocarcinoma, NOS	Stage IA	21979.0	308.0	1	Valid
+TCGA-50-8457	63.0	-23055.0	female	Alive		False	No	16.0	Adenocarcinoma with mixed subtypes	Stage IA	23055.0	1125.0	0	Valid
+TCGA-50-8459	68.0	-24859.0	male	Alive		False	No	13.0	Mucinous adenocarcinoma	Stage IIB	24859.0	1119.0	0	Valid
+TCGA-50-8460	74.0	-27270.0	male	Alive		False	No	18.0	Papillary adenocarcinoma, NOS	Stage IA	27270.0	829.0	0	Valid
+TCGA-53-7624	40.0	-14794.0	female	Dead	1043.0	False	No	40.0	Adenocarcinoma, NOS	Stage IV	14794.0	1043.0	1	Valid
+TCGA-53-7626	76.0	-28024.0	female	Dead	929.0	False	No	0.0	Adenocarcinoma, NOS	Stage IIA	28024.0	929.0	1	Valid
+TCGA-53-7813	51.0	-18875.0	female	Alive		False	Yes	0.0	Bronchiolo-alveolar carcinoma, non-mucinous	Stage IIIB	18875.0	424.0	0	Valid
+TCGA-53-A4EZ	63.0	-23201.0	male	Alive		False	No	93.0	Acinar cell carcinoma	Stage IIA	23201.0	1071.0	0	Valid
+TCGA-55-1592	65.0		male	Dead	701.0	False	No	35.0	Adenocarcinoma, NOS	Stage IA		701.0	1	Valid
+TCGA-55-1594	68.0	-25008.0	male	Alive		False		6.0	Adenocarcinoma, NOS	Stage IIIA	25008.0	1178.0	0	Valid
+TCGA-55-1595	74.0		female	Alive		False		4.0	Clear cell adenocarcinoma, NOS	Stage IA		1479.0	0	Valid
+TCGA-55-1596	55.0	-20381.0	male	Alive		False	No	2.0	Adenocarcinoma, NOS	Stage IIB	20381.0	2065.0	0	Valid
+TCGA-55-5899	58.0		male	Alive		False	No	87.0	Adenocarcinoma, NOS			930.0	0	Valid
+TCGA-55-6543	60.0		female	Alive		False	No	2.0	Bronchio-alveolar carcinoma, mucinous	Stage IA		435.0	0	Valid
+TCGA-55-6642	63.0	-23107.0	male	Alive		False	No	2.0	Adenocarcinoma, NOS	Stage IB	23107.0	2449.0	0	Valid
+TCGA-55-6712	71.0		male	Dead	171.0	False	No	24.0	Adenocarcinoma, NOS	Stage IIA		171.0	1	Valid
+TCGA-55-6968	61.0	-22344.0	male	Dead	1293.0	False	No		Adenocarcinoma, NOS	Stage IV	22344.0	1293.0	1	Valid
+TCGA-55-6969	52.0	-19270.0	male	Alive		False		43.0	Adenocarcinoma, NOS	Stage IB	19270.0	1239.0	0	Valid
+TCGA-55-6970	67.0	-24773.0	female	Dead	464.0	False	No		Papillary adenocarcinoma, NOS	Stage IIIA	24773.0	464.0	1	Valid
+TCGA-55-6971	59.0	-21734.0	female	Alive		False	No	390.0	Adenocarcinoma, NOS	Stage IB	21734.0	1400.0	0	Valid
+TCGA-55-6972	72.0	-26625.0	male	Dead	1632.0	False	No	12.0	Papillary adenocarcinoma, NOS	Stage IB	26625.0	1632.0	1	Valid
+TCGA-55-6975	61.0		male	Dead	118.0	False	No	2.0	Adenocarcinoma with mixed subtypes	Stage IIB		118.0	1	Valid
+TCGA-55-6978	81.0		male	Dead	176.0	False	No	21.0	Adenocarcinoma, NOS	Stage IIA		176.0	1	Valid
+TCGA-55-6979	59.0	-21780.0	female	Dead	237.0	False	No		Adenocarcinoma, NOS	Stage IIB	21780.0	237.0	1	Valid
+TCGA-55-6980	56.0		male	Alive		False	No	67.0	Bronchiolo-alveolar carcinoma, non-mucinous	Stage IA		2109.0	0	Valid
+TCGA-55-6981	53.0	-19497.0	female	Dead	1379.0	False	No		Adenocarcinoma, NOS	Stage IIIA	19497.0	1379.0	1	Valid
+TCGA-55-6982	79.0		female	Dead	995.0	False	No		Adenocarcinoma, NOS	Stage IIB		995.0	1	Valid
+TCGA-55-6983	81.0		male	Alive		False	No	37.0	Mucinous adenocarcinoma	Stage IIB		2823.0	0	Valid
+TCGA-55-6984	71.0		female	Dead	760.0	False	No	1.0	Adenocarcinoma, NOS	Stage IIB		760.0	1	Valid
+TCGA-55-6985	58.0	-21381.0	female	Alive		False	Yes	89.0	Adenocarcinoma, NOS	Stage IB	21381.0	1233.0	0	Valid
+TCGA-55-6986	74.0		female	Alive		False	No	57.0	Bronchiolo-alveolar carcinoma, non-mucinous	Stage IB		3261.0	0	Valid
+TCGA-55-6987	77.0	-28382.0	male	Alive		False	No	2.0	Adenocarcinoma, NOS	Stage IA	28382.0	2137.0	0	Valid
+TCGA-55-7227	77.0	-28458.0	male	Dead	952.0	False	No	53.0	Adenocarcinoma, NOS	Stage IIIA	28458.0	952.0	1	Valid
+TCGA-55-7281	70.0	-25870.0	female	Alive		False	No	18.0	Adenocarcinoma, NOS	Stage IA	25870.0	872.0	0	Valid
+TCGA-55-7283	76.0	-27946.0	female	Alive		False	No	35.0	Bronchiolo-alveolar carcinoma, non-mucinous	Stage IIIA	27946.0	609.0	0	Valid
+TCGA-55-7284	74.0	-27087.0	male	Dead	243.0	False	No	121.0	Bronchiolo-alveolar carcinoma, non-mucinous	Stage IIB	27087.0	243.0	1	Valid
+TCGA-55-7570	60.0	-22218.0	male	Alive		False	No	-1.0	Adenocarcinoma, NOS	Stage IA	22218.0	824.0	0	Valid
+TCGA-55-7573	72.0	-26302.0	female	Alive		False	No	4.0	Adenocarcinoma, NOS	Stage IA	26302.0	487.0	0	Valid
+TCGA-55-7574	64.0	-23703.0	female	Dead	995.0	False	No	95.0	Adenocarcinoma, NOS	Stage IB	23703.0	995.0	1	Valid
+TCGA-55-7576	54.0	-19917.0	male	Alive		False	No	40.0	Adenocarcinoma, NOS	Stage IB	19917.0	670.0	0	Valid
+TCGA-55-7724	76.0	-27891.0	female	Alive		False	No	-6.0	Adenocarcinoma, NOS	Stage IB	27891.0	705.0	0	Valid
+TCGA-55-7725	68.0	-24848.0	female	Alive		False	No	39.0	Adenocarcinoma, NOS	Stage IA	24848.0	442.0	0	Valid
+TCGA-55-7726	72.0	-26451.0	female	Alive		False	No	39.0	Adenocarcinoma, NOS	Stage IA	26451.0	652.0	0	Valid
+TCGA-55-7727	70.0	-25929.0	male	Alive		False	Yes	34.0	Adenocarcinoma, NOS	Stage IIIA	25929.0	119.0	0	Valid
+TCGA-55-7728	64.0	-23505.0	female	Alive		False	No	22.0	Mucinous adenocarcinoma	Stage IB	23505.0	704.0	0	Valid
+TCGA-55-7815	76.0	-28119.0	male	Alive		False	No	54.0	Adenocarcinoma, NOS	Stage IB	28119.0	773.0	0	Valid
+TCGA-55-7816	49.0	-18170.0	female	Dead	468.0	False	No	44.0	Adenocarcinoma, NOS	Stage IV	18170.0	468.0	1	Valid
+TCGA-55-7903	64.0	-23509.0	male	Alive		False	No	19.0	Adenocarcinoma, NOS	Stage IA	23509.0	567.0	0	Valid
+TCGA-55-7907	77.0	-28201.0	male	Dead	343.0	False	No	16.0	Adenocarcinoma, NOS	Stage IIA	28201.0	343.0	1	Valid
+TCGA-55-7910	50.0	-18289.0	female	Alive		False	No	197.0	Adenocarcinoma, NOS	Stage IIA	18289.0	1040.0	0	Valid
+TCGA-55-7911	70.0	-25746.0	female	Alive		False	No	21.0	Adenocarcinoma, NOS	Stage IA	25746.0	537.0	0	Valid
+TCGA-55-7913	61.0	-22326.0	female	Dead	561.0	False	No	62.0	Adenocarcinoma, NOS	Stage IA	22326.0	561.0	1	Valid
+TCGA-55-7914	71.0	-26105.0	female	Dead	187.0	False	No	3.0	Adenocarcinoma, NOS	Stage IIA	26105.0	187.0	1	Valid
+TCGA-55-7994	81.0	-29858.0	male	Alive		False	No	31.0	Adenocarcinoma, NOS	Stage IIB	29858.0	603.0	0	Valid
+TCGA-55-7995	73.0	-26837.0	female	Alive		False	No	5.0	Adenocarcinoma, NOS	Stage IA	26837.0	889.0	0	Valid
+TCGA-55-8085	64.0	-23596.0	male	Alive		False	No	33.0	Papillary adenocarcinoma, NOS	Stage IA	23596.0	904.0	0	Valid
+TCGA-55-8087	59.0	-21655.0	female	Alive		False	No	21.0	Adenocarcinoma, NOS	Stage IB	21655.0	462.0	0	Valid
+TCGA-55-8089	56.0	-20576.0	male	Dead	702.0	False	No	100.0	Adenocarcinoma, NOS	Stage IA	20576.0	702.0	1	Valid
+TCGA-55-8090	80.0	-29235.0	male	Dead	598.0	False	No	6.0	Adenocarcinoma, NOS	Stage IA	29235.0	598.0	1	Valid
+TCGA-55-8091	74.0	-27385.0	male	Alive		False	No	43.0	Adenocarcinoma, NOS	Stage IB	27385.0	600.0	0	Valid
+TCGA-55-8092	75.0	-27597.0	male	Dead	154.0	False	No	26.0	Adenocarcinoma, NOS	Stage IIB	27597.0	154.0	1	Valid
+TCGA-55-8094	51.0	-18903.0	male	Alive		False	No	0.0	Adenocarcinoma, NOS	Stage IV	18903.0	541.0	0	Valid
+TCGA-55-8096	67.0	-24684.0	female	Dead	719.0	False	No	47.0	Adenocarcinoma, NOS	Stage IB	24684.0	719.0	1	Valid
+TCGA-55-8097	60.0	-22260.0	female	Alive		False	No	15.0	Adenocarcinoma, NOS	Stage IA	22260.0	476.0	0	Valid
+TCGA-55-8203	69.0	-25477.0	female	Alive		False	No	4.0	Adenocarcinoma, NOS	Stage IA	25477.0	547.0	0	Valid
+TCGA-55-8204	87.0	-31818.0	female	Alive		False	No	0.0	Adenocarcinoma, NOS	Stage IB	31818.0	515.0	0	Valid
+TCGA-55-8205	76.0	-28063.0	female	Alive		False	No	33.0	Adenocarcinoma, NOS	Stage IIA	28063.0	599.0	0	Valid
+TCGA-55-8206	56.0	-20690.0	male	Alive		False	No	46.0	Adenocarcinoma, NOS	Stage IA	20690.0	888.0	0	Valid
+TCGA-55-8207	73.0	-26897.0	male	Alive		False	No	60.0	Acinar cell carcinoma	Stage IB	26897.0	977.0	0	Valid
+TCGA-55-8208	73.0	-26716.0	female	Alive		False	Yes	0.0	Adenocarcinoma, NOS	Stage IA	26716.0	674.0	0	Valid
+TCGA-55-8299	61.0	-22626.0	female	Dead	469.0	False	No	39.0	Adenocarcinoma, NOS	Stage IA	22626.0	469.0	1	Valid
+TCGA-55-8301	58.0	-21535.0	male	Alive		False	No	44.0	Adenocarcinoma, NOS	Stage IB	21535.0	534.0	0	Valid
+TCGA-55-8302	54.0	-20011.0	male	Alive		False	No	23.0	Adenocarcinoma, NOS	Stage IB	20011.0	478.0	0	Valid
+TCGA-55-8505	62.0	-22676.0	male	Alive		False	No	23.0	Adenocarcinoma, NOS	Stage IIIA	22676.0	440.0	0	Valid
+TCGA-55-8506	62.0	-22850.0	female	Alive		False		11.0	Adenocarcinoma, NOS	Stage IIB	22850.0	11.0	0	Valid
+TCGA-55-8507	53.0	-19390.0	male	Alive		False	No	8.0	Adenocarcinoma, NOS	Stage IA	19390.0	418.0	0	Valid
+TCGA-55-8508	60.0	-22159.0	female	Alive		False	No	15.0	Mucinous adenocarcinoma	Stage IIA	22159.0	617.0	0	Valid
+TCGA-55-8510	55.0	-20410.0	female	Alive		False	No	73.0	Adenocarcinoma, NOS	Stage IB	20410.0	539.0	0	Valid
+TCGA-55-8511	73.0	-26986.0	female	Alive		False	No	9.0	Adenocarcinoma, NOS	Stage IB	26986.0	552.0	0	Valid
+TCGA-55-8512	41.0	-15266.0	male	Dead	607.0	False	No	3.0	Bronchiolo-alveolar carcinoma, non-mucinous	Stage IV	15266.0	607.0	1	Valid
+TCGA-55-8513	77.0	-28284.0	female	Alive		False	No	21.0	Mucinous adenocarcinoma	Stage IIB	28284.0	791.0	0	Valid
+TCGA-55-8514	70.0	-25608.0	female	Alive		False	No	61.0	Adenocarcinoma, NOS	Stage IB	25608.0	520.0	0	Valid
+TCGA-55-8614	76.0	-27924.0	male	Alive		False	No	41.0	Adenocarcinoma, NOS	Stage IB	27924.0	536.0	0	Valid
+TCGA-55-8615	67.0	-24786.0	male	Alive		False	No	15.0	Adenocarcinoma, NOS	Stage IIIA	24786.0	446.0	0	Valid
+TCGA-55-8616	58.0	-21225.0	female	Alive		False		48.0	Adenocarcinoma, NOS	Stage IB	21225.0	48.0	0	Valid
+TCGA-55-8619	72.0	-26616.0	female	Alive		False	No	49.0	Mucinous adenocarcinoma	Stage IIB	26616.0	416.0	0	Valid
+TCGA-55-8620	60.0	-22091.0	male	Dead	375.0	False	No	66.0	Adenocarcinoma, NOS	Stage IV	22091.0	375.0	1	Valid
+TCGA-55-8621	75.0	-27485.0	female	Alive		False	No	106.0	Adenocarcinoma, NOS	Stage IA	27485.0	515.0	0	Valid
+TCGA-55-A48X	63.0	-23341.0	female	Alive		False	No	33.0	Adenocarcinoma, NOS	Stage IIA	23341.0	689.0	0	Valid
+TCGA-55-A48Y	69.0	-25384.0	male	Alive		False	No	38.0	Adenocarcinoma, NOS	Stage IIA	25384.0	630.0	0	Valid
+TCGA-55-A48Z	60.0	-22056.0	female	Alive		False	No	29.0	Adenocarcinoma with mixed subtypes	Stage IIIB	22056.0	651.0	0	Valid
+TCGA-55-A490	78.0	-28728.0	male	Dead	99.0	False	No	48.0	Adenocarcinoma, NOS	Stage IIA	28728.0	99.0	1	Valid
+TCGA-55-A491	81.0	-29593.0	female	Alive		False	No	0.0	Adenocarcinoma, NOS	Stage IA	29593.0	626.0	0	Valid
+TCGA-55-A492	70.0	-25719.0	female	Alive		False	No	1.0	Adenocarcinoma, NOS	Stage IA	25719.0	596.0	0	Valid
+TCGA-55-A493	54.0	-20027.0	female	Alive		False		19.0	Adenocarcinoma, NOS	Stage IB	20027.0	28.0	0	Valid
+TCGA-55-A494	61.0	-22540.0	female	Alive		False	No	5.0	Adenocarcinoma, NOS	Stage IB	22540.0	481.0	0	Valid
+TCGA-55-A4DF	88.0	-32432.0	male	Dead	440.0	True	No	47.0	Adenocarcinoma, NOS	Stage IA	32432.0	440.0	1	Valid
+TCGA-55-A4DG	71.0	-26044.0	male	Alive		False	No	162.0	Adenocarcinoma, NOS	Stage IA	26044.0	608.0	0	Valid
+TCGA-55-A57B	80.0	-29452.0	female	Alive		False	No	21.0	Adenocarcinoma with mixed subtypes	Stage IA	29452.0	546.0	0	Valid
+TCGA-62-8394	65.0	-23758.0	female	Dead	139.0	False	No	-15.0	Adenocarcinoma with mixed subtypes	Stage IIIB	23758.0	139.0	1	Valid
+TCGA-62-8395	80.0	-29311.0	female	Alive		False	No	-1.0	Adenocarcinoma with mixed subtypes	Stage IIB	29311.0	1216.0	0	Valid
+TCGA-62-8397	70.0	-25728.0	female	Alive		False	No	-5.0	Adenocarcinoma with mixed subtypes	Stage IIB	25728.0	1289.0	0	Valid
+TCGA-62-8398	55.0	-20197.0	male	Dead	444.0	False	No	-1.0	Adenocarcinoma with mixed subtypes	Stage IIIA	20197.0	444.0	1	Valid
+TCGA-62-8399	62.0	-22952.0	male	Alive		False	No	-1.0	Adenocarcinoma with mixed subtypes	Stage IIIA	22952.0	2696.0	0	Valid
+TCGA-62-8402	73.0	-26934.0	female	Dead	1498.0	False	No	-3.0	Adenocarcinoma with mixed subtypes	Stage IIIA	26934.0	1498.0	1	Valid
+TCGA-62-A46O	65.0	-24050.0	female	Dead	1454.0	False	No	0.0	Adenocarcinoma, NOS	Stage IB	24050.0	1454.0	1	Valid
+TCGA-62-A46P	65.0	-23993.0	male	Dead	594.0	False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IB	23993.0	594.0	1	Valid
+TCGA-62-A46R	54.0	-20063.0	female	Dead	1725.0	False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IB	20063.0	1725.0	1	Valid
+TCGA-62-A46S	73.0	-26825.0	male	Dead	1653.0	False	No	18.0	Papillary adenocarcinoma, NOS	Stage IB	26825.0	1653.0	1	Valid
+TCGA-62-A46U	71.0	-25998.0	female	Alive		False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IIB	25998.0	2067.0	0	Valid
+TCGA-62-A46V	78.0	-28495.0	female	Alive		False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IB	28495.0	2199.0	0	Valid
+TCGA-62-A46Y	70.0	-25905.0	female	Dead	414.0	False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IIIA	25905.0	414.0	1	Valid
+TCGA-62-A470	84.0	-30689.0	male	Dead	1194.0	False	No	0.0	Acinar cell carcinoma	Stage IB	30689.0	1194.0	1	Valid
+TCGA-62-A471	64.0	-23689.0	male	Alive		False	No	0.0	Adenocarcinoma, NOS	Stage IIB	23689.0	1246.0	0	Valid
+TCGA-62-A472	70.0	-25893.0	male	Alive		False	No	0.0	Adenocarcinoma, NOS	Stage IIB	25893.0	910.0	0	Valid
+TCGA-64-1676	58.0	-21428.0	male	Alive		False		0.0	Adenocarcinoma, NOS	Stage IA	21428.0	1728.0	0	Valid
+TCGA-64-1677	77.0	-28482.0	female	Dead	628.0	False	No	0.0	Adenocarcinoma, NOS	Stage IIIA	28482.0	628.0	1	Valid
+TCGA-64-1678	70.0	-25931.0	female	Alive		False		-5.0	Adenocarcinoma, NOS		25931.0	1189.0	0	Valid
+TCGA-64-1679	58.0	-21310.0	female	Alive		False	No	18.0	Adenocarcinoma, NOS	Stage IIIA	21310.0	2488.0	0	Valid
+TCGA-64-1680	63.0	-23267.0	male	Alive		False		-9.0	Adenocarcinoma with mixed subtypes	Stage IV	23267.0	1126.0	0	Valid
+TCGA-64-1681	61.0	-22525.0	female	Dead	1167.0	False	No	42.0	Adenocarcinoma, NOS	Stage IA	22525.0	1167.0	1	Valid
+TCGA-64-5774	60.0	-22059.0	male	Alive		False		-8.0	Adenocarcinoma, NOS	Stage IB	22059.0	2676.0	0	Valid
+TCGA-64-5775	71.0	-26058.0	male	Dead	62.0	False	No	-21.0	Adenocarcinoma, NOS	Stage IIIA	26058.0	62.0	1	Valid
+TCGA-64-5778	60.0	-21927.0	male	Alive		False	No	0.0	Bronchiolo-alveolar carcinoma, non-mucinous	Stage IB	21927.0	1305.0	0	Valid
+TCGA-64-5779	61.0	-22305.0	male	Alive		False		47.0	Acinar cell carcinoma	Stage IIIA	22305.0	864.0	0	Valid
+TCGA-64-5781	55.0	-20219.0	female	Alive		False		57.0	Adenocarcinoma with mixed subtypes	Stage IB	20219.0	1559.0	0	Valid
+TCGA-64-5815	74.0	-27280.0	male	Alive		False		38.0	Adenocarcinoma with mixed subtypes	Stage IIB	27280.0	866.0	0	Valid
+TCGA-67-3770	70.0	-25658.0	female	Alive		False		47.0	Adenocarcinoma, NOS	Stage IA	25658.0	610.0	0	Valid
+TCGA-67-3771	77.0	-28406.0	female	Alive		False		59.0	Adenocarcinoma, NOS	Stage IA	28406.0	610.0	0	Valid
+TCGA-67-3772	82.0	-29989.0	female	Alive		False		18.0	Adenocarcinoma, NOS	Stage IB	29989.0	573.0	0	Valid
+TCGA-67-3773	84.0	-30706.0	female	Alive		False		50.0	Adenocarcinoma, NOS	Stage IB	30706.0	427.0	0	Valid
+TCGA-67-3774	73.0	-26704.0	female	Alive		False		18.0	Adenocarcinoma, NOS	Stage IB	26704.0	385.0	0	Valid
+TCGA-67-4679	68.0	-25202.0	male	Alive		False		7.0	Adenocarcinoma, NOS		25202.0	448.0	0	Valid
+TCGA-67-6215	52.0	-19310.0	female	Alive		False		14.0	Adenocarcinoma, NOS	Stage IB	19310.0	174.0	0	Valid
+TCGA-67-6216	57.0	-20967.0	female	Alive		False		10.0	Adenocarcinoma, NOS	Stage IA	20967.0	141.0	0	Valid
+TCGA-67-6217	73.0	-26920.0	female	Alive		False		-6.0	Adenocarcinoma, NOS	Stage IIA	26920.0	422.0	0	Valid
+TCGA-69-7760	73.0	-26777.0	male	Alive		False		7.0	Adenocarcinoma with mixed subtypes	Stage IIB	26777.0	202.0	0	Valid
+TCGA-69-7761	84.0	-31041.0	male	Alive		False		40.0	Acinar cell carcinoma	Stage IB	31041.0	186.0	0	Valid
+TCGA-69-7763	69.0	-25316.0	male	Alive		False		598.0	Acinar cell carcinoma	Stage IA	25316.0	690.0	0	Valid
+TCGA-69-7764	75.0	-27693.0	male	Alive		False		323.0	Adenocarcinoma with mixed subtypes	Stage IA	27693.0	414.0	0	Valid
+TCGA-69-7765	56.0	-20625.0	male	Alive		False		29.0	Adenocarcinoma with mixed subtypes		20625.0	165.0	0	Valid
+TCGA-69-7973	42.0	-15355.0	female	Alive		False		20.0	Adenocarcinoma with mixed subtypes	Stage IB	15355.0	230.0	0	Valid
+TCGA-69-7974	54.0	-20021.0	female	Alive		False		72.0	Adenocarcinoma with mixed subtypes	Stage IIIA	20021.0	184.0	0	Valid
+TCGA-69-7978	59.0	-21785.0	male	Alive		False	No	-8.0	Adenocarcinoma with mixed subtypes	Stage IIB	21785.0	134.0	0	Valid
+TCGA-69-7979	71.0	-26180.0	female	Alive		False	No	36.0	Acinar cell carcinoma	Stage IB	26180.0	408.0	0	Valid
+TCGA-69-7980	70.0	-25583.0	female	Alive		False	No	22.0	Acinar cell carcinoma	Stage I	25583.0	411.0	0	Valid
+TCGA-69-8253	59.0	-21771.0	female	Alive		False	No	-8.0	Adenocarcinoma with mixed subtypes	Stage IIA	21771.0	426.0	0	Valid
+TCGA-69-8254	85.0	-31134.0	male	Alive		False	No	-3.0	Adenocarcinoma with mixed subtypes		31134.0	409.0	0	Valid
+TCGA-69-8255	71.0	-26289.0	male	Alive		False	No	77.0	Solid carcinoma, NOS	Stage IA	26289.0	129.0	0	Valid
+TCGA-69-8453	77.0	-28413.0	male	Alive		False	No	-5.0	Mucinous adenocarcinoma	Stage IIB	28413.0	813.0	0	Valid
+TCGA-69-A59K	60.0	-22093.0	female	Alive		False	No	8.0	Adenocarcinoma with mixed subtypes	Stage IIB	22093.0	591.0	0	Valid
+TCGA-71-6725	48.0	-17793.0	female	Alive		False	No	61.0	Papillary adenocarcinoma, NOS	Stage IB	17793.0	256.0	0	Valid
+TCGA-71-8520	60.0	-21921.0	female	Dead	210.0	False	No	3.0	Adenocarcinoma, NOS	Stage IB	21921.0	210.0	1	Valid
+TCGA-73-4658	80.0	-29508.0	female	Dead	1600.0	False	No	-8.0	Adenocarcinoma, NOS	Stage IB	29508.0	1600.0	1	Valid
+TCGA-73-4659	66.0	-24253.0	male	Dead	711.0	False	No		Adenocarcinoma, NOS	Stage IIIA	24253.0	711.0	1	Valid
+TCGA-73-4662	65.0	-23762.0	female	Alive		False	No	-6.0	Adenocarcinoma, NOS	Stage IA	23762.0	2515.0	0	Valid
+TCGA-73-4666	52.0	-19074.0	female	Alive		False		-81.0	Adenocarcinoma, NOS	Stage IV	19074.0	800.0	0	Valid
+TCGA-73-4668	66.0	-24255.0	female	Alive		False		-29.0	Invasive micropapillary carcinoma	Stage IIB	24255.0	467.0	0	Valid
+TCGA-73-4670	69.0	-25526.0	female	Alive		False		-9.0	Adenocarcinoma, NOS	Stage IV	25526.0	131.0	0	Valid
+TCGA-73-4675	59.0	-21614.0	male	Dead	922.0	False	No	-37.0	Adenocarcinoma, NOS	Stage IIIA	21614.0	922.0	1	Valid
+TCGA-73-4676	45.0	-16746.0	male	Dead	281.0	False	No	-14.0	Adenocarcinoma, NOS	Stage IIA	16746.0	281.0	1	Valid
+TCGA-73-4677	74.0	-27381.0	male	Dead	38.0	False	No	-9.0	Adenocarcinoma, NOS		27381.0	38.0	1	Valid
+TCGA-73-7498	58.0	-21527.0	female	Alive		False	No	-22.0	Bronchiolo-alveolar carcinoma, non-mucinous	Stage IA	21527.0	1189.0	0	Valid
+TCGA-73-7499	81.0	-29683.0	female	Dead	1531.0	False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IB	29683.0	1531.0	1	Valid
+TCGA-73-A9RS	41.0	-15162.0	male	Dead	340.0	False	No	-10.0	Mucinous adenocarcinoma	Stage IIB	15162.0	340.0	1	Valid
+TCGA-75-5122			male	Dead		False	No		Adenocarcinoma, NOS	Stage IB			1	Missing
+TCGA-75-5125			male	Dead	2027.0	False	No		Adenocarcinoma, NOS	Stage IIB		2027.0	1	Valid
+TCGA-75-5126			female	Alive		False			Papillary adenocarcinoma, NOS	Stage IIIA			0	Missing
+TCGA-75-5146			male	Alive		False	No		Bronchiolo-alveolar carcinoma, non-mucinous	Stage IB		2368.0	0	Valid
+TCGA-75-5147			female	Alive		False	No		Bronchiolo-alveolar carcinoma, non-mucinous	Stage IB		1333.0	0	Valid
+TCGA-75-6203			female	Alive		False			Adenocarcinoma, NOS	Stage IIIA			0	Missing
+TCGA-75-6205			female	Dead		False	No		Adenocarcinoma, NOS	Stage IB			1	Missing
+TCGA-75-6206			male	Alive		False	No		Adenocarcinoma, NOS	Stage IB		2590.0	0	Valid
+TCGA-75-6207			male	Dead		False	No		Adenocarcinoma, NOS	Stage IIIA			1	Missing
+TCGA-75-6211			female	Dead		False	No		Adenocarcinoma, NOS	Stage IB			1	Missing
+TCGA-75-6212			female	Dead	1516.0	False	No		Invasive micropapillary carcinoma	Stage IIB		1516.0	1	Valid
+TCGA-75-6214			female	Dead	1115.0	False	No		Adenocarcinoma, NOS	Stage IIIA		1115.0	1	Valid
+TCGA-75-7025			male	Alive		False	No		Adenocarcinoma, NOS	Stage IB		3305.0	0	Valid
+TCGA-75-7027			male	Alive		False	No		Adenocarcinoma, NOS	Stage IB		3059.0	0	Valid
+TCGA-75-7030			male	Alive		False			Adenocarcinoma, NOS	Stage IIB			0	Missing
+TCGA-75-7031			female	Alive		False			Adenocarcinoma, NOS	Stage IB			0	Missing
+TCGA-78-7143	62.0	-22673.0	female	Dead	4961.0	False	No	4607.0	Bronchiolo-alveolar carcinoma, non-mucinous	Stage IB	22673.0	4961.0	1	Valid
+TCGA-78-7145	52.0	-19080.0	female	Dead	826.0	False	No	-1.0	Adenocarcinoma, NOS	Stage IV	19080.0	826.0	1	Valid
+TCGA-78-7146	71.0	-26272.0	female	Dead	173.0	False	No	-1.0	Adenocarcinoma with mixed subtypes	Stage IIIA	26272.0	173.0	1	Valid
+TCGA-78-7147	67.0	-24809.0	female	Dead	586.0	False	No	174.0	Adenocarcinoma, NOS	Stage IIB	24809.0	586.0	1	Valid
+TCGA-78-7148	71.0	-25990.0	male	Dead	626.0	False	No	181.0	Adenocarcinoma with mixed subtypes	Stage IIB	25990.0	626.0	1	Valid
+TCGA-78-7149	71.0	-26285.0	male	Alive		False	No	1.0	Adenocarcinoma with mixed subtypes	Stage IIIB	26285.0	3940.0	0	Valid
+TCGA-78-7150	59.0	-21891.0	male	Dead	666.0	False	No	-31.0	Adenocarcinoma, NOS	Stage IIB	21891.0	666.0	1	Valid
+TCGA-78-7152	65.0	-23782.0	male	Dead	1215.0	False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IB	23782.0	1215.0	1	Valid
+TCGA-78-7153	65.0	-23922.0	female	Alive		False	No	-1.0	Adenocarcinoma with mixed subtypes	Stage IB	23922.0	3635.0	0	Valid
+TCGA-78-7154	72.0	-26481.0	male	Dead	593.0	False	No	-1.0	Adenocarcinoma, NOS	Stage IIIA	26481.0	593.0	1	Valid
+TCGA-78-7155	68.0	-24863.0	male	Dead	1171.0	False	No	-1.0	Adenocarcinoma, NOS	Stage IB	24863.0	1171.0	1	Valid
+TCGA-78-7156	62.0	-22720.0	male	Dead	976.0	False	No	-1.0	Adenocarcinoma with mixed subtypes	Stage IV	22720.0	976.0	1	Valid
+TCGA-78-7158	59.0	-21742.0	female	Dead	179.0	False	No	-1.0	Adenocarcinoma with mixed subtypes	Stage IIIB	21742.0	179.0	1	Valid
+TCGA-78-7159	60.0	-22261.0	female	Alive		False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IA	22261.0	1974.0	0	Valid
+TCGA-78-7160	61.0	-22385.0	male	Dead	697.0	False	No	-1.0	Adenocarcinoma with mixed subtypes	Stage IV	22385.0	697.0	1	Valid
+TCGA-78-7161	69.0	-25294.0	female	Dead	291.0	False	No	-55.0	Adenocarcinoma with mixed subtypes	Stage IIB	25294.0	291.0	1	Valid
+TCGA-78-7162	75.0	-27593.0	male	Dead	3169.0	False	No		Adenocarcinoma with mixed subtypes	Stage IA	27593.0	3169.0	1	Valid
+TCGA-78-7163	60.0	-22002.0	male	Alive		False	No	6812.0	Adenocarcinoma, NOS	Stage IB	22002.0	7248.0	0	Valid
+TCGA-78-7166	84.0	-30869.0	male	Dead	258.0	False	No		Adenocarcinoma, NOS	Stage IIB	30869.0	258.0	1	Valid
+TCGA-78-7167	77.0	-28295.0	male	Dead	2681.0	False	No	-1.0	Papillary adenocarcinoma, NOS	Stage IV	28295.0	2681.0	1	Valid
+TCGA-78-7220	53.0	-19480.0	female	Dead	807.0	False	No	-1.0	Adenocarcinoma with mixed subtypes	Stage IIIA	19480.0	807.0	1	Valid
+TCGA-78-7535	45.0	-16571.0	male	Dead	949.0	False	No		Adenocarcinoma, NOS	Stage IB	16571.0	949.0	1	Valid
+TCGA-78-7536	69.0	-25558.0	male	Dead	244.0	False	No	-1.0	Adenocarcinoma, NOS	Stage IIIA	25558.0	244.0	1	Valid
+TCGA-78-7537	72.0	-26610.0	male	Dead	1622.0	False	No	1.0	Adenocarcinoma with mixed subtypes	Stage IB	26610.0	1622.0	1	Valid
+TCGA-78-7539	75.0	-27445.0	female	Alive		False	No	-27.0	Adenocarcinoma with mixed subtypes	Stage IIA	27445.0	791.0	0	Valid
+TCGA-78-7540	66.0	-24440.0	female	Dead	1197.0	False	No	-1.0	Bronchio-alveolar carcinoma, mucinous	Stage IB	24440.0	1197.0	1	Valid
+TCGA-78-7542	56.0	-20763.0	male	Dead	321.0	False	No		Adenocarcinoma, NOS	Stage IB	20763.0	321.0	1	Valid
+TCGA-78-7633	67.0	-24713.0	male	Dead	1528.0	False	No	-71.0	Adenocarcinoma with mixed subtypes	Stage IB	24713.0	1528.0	1	Valid
+TCGA-78-8640	59.0	-21832.0	male	Alive		False	No	5200.0	Adenocarcinoma, NOS	Stage IIA	21832.0	7062.0	0	Valid
+TCGA-78-8648	58.0	-21443.0	female	Dead	1209.0	False	No	-29.0	Adenocarcinoma, NOS	Stage IIB	21443.0	1209.0	1	Valid
+TCGA-78-8655	77.0	-28379.0	female	Alive		False	Yes	2.0	Adenocarcinoma with mixed subtypes	Stage IA	28379.0	2360.0	0	Valid
+TCGA-78-8660	69.0	-25422.0	male	Dead	321.0	False	No		Adenocarcinoma, NOS	Stage IIB	25422.0	321.0	1	Valid
+TCGA-78-8662	53.0	-19563.0	female	Dead	3361.0	False	No	-1.0	Adenocarcinoma, NOS	Stage IB	19563.0	3361.0	1	Valid
+TCGA-80-5607			female	Alive		False			Adenocarcinoma, NOS	Stage IIB			0	Missing
+TCGA-80-5608			female	Alive		False	No		Adenocarcinoma, NOS	Stage IA		2832.0	0	Valid
+TCGA-80-5611			male	Alive		False	No		Solid carcinoma, NOS	Stage IB		2595.0	0	Valid
+TCGA-83-5908	59.0	-21760.0	female	Alive		False		-6.0	Adenocarcinoma, NOS	Stage IA	21760.0	824.0	0	Valid
+TCGA-86-6562	52.0	-19301.0	male	Dead	376.0	False	No	-1.0	Adenocarcinoma, NOS	Stage IIA	19301.0	376.0	1	Valid
+TCGA-86-6851	73.0	-26808.0	female	Alive		False	Yes	0.0	Adenocarcinoma with mixed subtypes	Stage IIA	26808.0	179.0	0	Valid
+TCGA-86-7701	66.0	-24209.0	male	Alive		False	No	-1.0	Adenocarcinoma, NOS	Stage IV	24209.0	947.0	0	Valid
+TCGA-86-7711	70.0	-25719.0	male	Dead	1046.0	False	No	-1.0	Adenocarcinoma, NOS	Stage IIA	25719.0	1046.0	1	Valid
+TCGA-86-7713	70.0	-25791.0	male	Alive		False	No	-1.0	Adenocarcinoma, NOS	Stage IIA	25791.0	1157.0	0	Valid
+TCGA-86-7714	61.0	-22619.0	female	Dead	625.0	False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IIIA	22619.0	625.0	1	Valid
+TCGA-86-7953	69.0	-25315.0	female	Alive		False	No	-1.0	Bronchiolo-alveolar adenocarcinoma, NOS	Stage IA	25315.0	997.0	0	Valid
+TCGA-86-7954	68.0	-25062.0	female	Alive		False	No	0.0	Bronchiolo-alveolar adenocarcinoma, NOS	Stage IB	25062.0	605.0	0	Valid
+TCGA-86-7955	62.0	-22772.0	male	Alive		False	No	-1.0	Adenocarcinoma, NOS	Stage IB	22772.0	1072.0	0	Valid
+TCGA-86-8054	61.0	-22584.0	male	Alive		False	No	-1.0	Acinar cell carcinoma	Stage IIB	22584.0	1148.0	0	Valid
+TCGA-86-8055	79.0	-29124.0	male	Dead	124.0	False	No	-1.0	Adenocarcinoma, NOS	Stage IIA	29124.0	124.0	1	Valid
+TCGA-86-8056	63.0	-23369.0	female	Alive		False	Yes	0.0	Adenocarcinoma with mixed subtypes	Stage IIIA	23369.0	139.0	0	Valid
+TCGA-86-8073	58.0	-21214.0	male	Alive		False	No	-1.0	Bronchiolo-alveolar adenocarcinoma, NOS	Stage IB	21214.0	740.0	0	Valid
+TCGA-86-8074	62.0	-22862.0	female	Alive		False	Yes	-1.0	Papillary adenocarcinoma, NOS	Stage IIA	22862.0	24.0	0	Valid
+TCGA-86-8075	66.0	-24402.0	female	Dead	694.0	False	No	-1.0	Adenocarcinoma, NOS	Stage IB	24402.0	694.0	1	Valid
+TCGA-86-8076	42.0	-15605.0	male	Alive		False	No	-1.0	Papillary adenocarcinoma, NOS	Stage IA	15605.0	993.0	0	Valid
+TCGA-86-8278	63.0	-23117.0	female	Alive		False	No	-1.0	Mucinous adenocarcinoma	Stage IIB	23117.0	944.0	0	Valid
+TCGA-86-8279	46.0	-17032.0	male	Alive		False	No	-1.0	Adenocarcinoma, NOS	Stage IIA	17032.0	949.0	0	Valid
+TCGA-86-8280	54.0	-19977.0	female	Alive		False	No	-1.0	Bronchiolo-alveolar carcinoma, non-mucinous	Stage IIA	19977.0	701.0	0	Valid
+TCGA-86-8281	75.0	-27409.0	male	Alive		False	Yes	0.0	Adenocarcinoma, NOS	Stage IA	27409.0	0.0	0	Zero-day - review
+TCGA-86-8358	44.0	-16409.0	male	Alive		False	No	-1.0	Adenocarcinoma, NOS	Stage IB	16409.0	653.0	0	Valid
+TCGA-86-8359	52.0	-19088.0	male	Dead	444.0	False	No	19.0	Adenocarcinoma, NOS	Stage IIIA	19088.0	444.0	1	Valid
+TCGA-86-8585	57.0	-20918.0	male	Alive		False	Yes	34.0	Solid carcinoma, NOS	Stage IB	20918.0	353.0	0	Valid
+TCGA-86-8668	61.0	-22383.0	female	Alive		False	No	-1.0	Bronchio-alveolar carcinoma, mucinous	Stage IA	22383.0	423.0	0	Valid
+TCGA-86-8669	64.0	-23443.0	male	Alive		False	No	-1.0	Adenocarcinoma, NOS	Stage IA	23443.0	938.0	0	Valid
+TCGA-86-8671	72.0	-26448.0	female	Alive		False	No	-1.0	Papillary adenocarcinoma, NOS	Stage IIB	26448.0	839.0	0	Valid
+TCGA-86-8672	59.0	-21682.0	male	Dead	19.0	False	No	14.0	Adenocarcinoma, NOS	Stage IIB	21682.0	19.0	1	Valid
+TCGA-86-8673	61.0	-22571.0	male	Alive		False	No	-3.0	Bronchiolo-alveolar carcinoma, non-mucinous	Stage IB	22571.0	862.0	0	Valid
+TCGA-86-8674	50.0	-18479.0	male	Alive		False	No	-1.0	Papillary adenocarcinoma, NOS	Stage IIA	18479.0	806.0	0	Valid
+TCGA-86-A456	78.0	-28533.0	female	Alive		False	No	0.0	Papillary adenocarcinoma, NOS	Stage IA	28533.0	896.0	0	Valid
+TCGA-86-A4D0	48.0	-17607.0	male	Dead	116.0	False	No	-1.0	Adenocarcinoma, NOS	Stage IIA	17607.0	116.0	1	Valid
+TCGA-86-A4JF	56.0	-20491.0	male	Dead	737.0	False	No	-17.0	Adenocarcinoma, NOS	Stage IIB	20491.0	737.0	1	Valid
+TCGA-86-A4P7	63.0	-23330.0	female	Alive		False	No	-1.0	Adenocarcinoma, NOS	Stage IB	23330.0	415.0	0	Valid
+TCGA-86-A4P8	59.0	-21738.0	female	Alive		False	No	-3.0	Adenocarcinoma, NOS	Stage IIIA	21738.0	805.0	0	Valid
+TCGA-91-6828	70.0	-25870.0	male	Alive		False		0.0	Adenocarcinoma, NOS	Stage IA	25870.0	323.0	0	Valid
+TCGA-91-6829	78.0	-28841.0	male	Dead	1258.0	False	No	52.0	Bronchiolo-alveolar carcinoma, non-mucinous	Stage IB	28841.0	1258.0	1	Valid
+TCGA-91-6830	65.0	-23922.0	female	Alive		False	Yes	0.0	Adenocarcinoma, NOS	Stage IIA	23922.0	60.0	0	Valid
+TCGA-91-6831	66.0	-24436.0	male	Alive		False	Yes	39.0	Adenocarcinoma, NOS	Stage IB	24436.0	310.0	0	Valid
+TCGA-91-6835	81.0	-29887.0	female	Alive		False	Yes	78.0	Adenocarcinoma, NOS	Stage IA	29887.0	79.0	0	Valid
+TCGA-91-6836	52.0	-19216.0	female	Alive		False	No	11.0	Adenocarcinoma, NOS	Stage IB	19216.0	417.0	0	Valid
+TCGA-91-6840	59.0	-21854.0	female	Alive		False		0.0	Adenocarcinoma, NOS	Stage IA	21854.0	372.0	0	Valid
+TCGA-91-6847	62.0	-22862.0	female	Alive		False	Yes	24.0	Adenocarcinoma, NOS	Stage IB	22862.0	842.0	0	Valid
+TCGA-91-6848	59.0	-21829.0	male	Alive		False	Yes	55.0	Adenocarcinoma, NOS	Stage IIIA	21829.0	224.0	0	Valid
+TCGA-91-6849	75.0	-27676.0	female	Alive		False	Yes	28.0	Adenocarcinoma, NOS	Stage IIIA	27676.0	35.0	0	Valid
+TCGA-91-7771	62.0	-22926.0	male	Alive		False	No	31.0	Adenocarcinoma, NOS	Stage IIB	22926.0	492.0	0	Valid
+TCGA-91-8496	63.0	-23358.0	female	Alive		False	No	30.0	Bronchiolo-alveolar carcinoma, non-mucinous	Stage IB	23358.0	505.0	0	Valid
+TCGA-91-8497	75.0	-27632.0	female	Dead	434.0	False	No	0.0	Adenocarcinoma, NOS	Stage IA	27632.0	434.0	1	Valid
+TCGA-91-8499	76.0	-27853.0	female	Alive		False	Yes	0.0	Adenocarcinoma, NOS	Stage IA	27853.0	36.0	0	Valid
+TCGA-91-A4BC	59.0	-21565.0	male	Alive		False	Yes	8.0	Adenocarcinoma, NOS	Stage IIA	21565.0	44.0	0	Valid
+TCGA-91-A4BD	78.0	-28544.0	male	Alive		False	No	0.0	Adenocarcinoma, NOS	Stage IIA	28544.0	603.0	0	Valid
+TCGA-93-7347	76.0	-27949.0	female	Alive		False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IA	27949.0	683.0	0	Valid
+TCGA-93-7348	75.0	-27456.0	female	Alive		False	No	-13.0	Adenocarcinoma, NOS	Stage IA	27456.0	531.0	0	Valid
+TCGA-93-8067	77.0	-28453.0	male	Alive		False	No	0.0	Adenocarcinoma, NOS	Stage IB	28453.0	186.0	0	Valid
+TCGA-93-A4JN	71.0	-26273.0	male	Alive		False	No	0.0	Acinar cell carcinoma	Stage IV	26273.0	718.0	0	Valid
+TCGA-93-A4JO	70.0	-25898.0	male	Dead	33.0	False	No	-3.0	Adenocarcinoma with mixed subtypes	Stage IA	25898.0	33.0	1	Valid
+TCGA-93-A4JP	64.0	-23620.0	male	Alive		False	No	0.0	Papillary adenocarcinoma, NOS	Stage IV	23620.0	578.0	0	Valid
+TCGA-93-A4JQ	49.0	-17951.0	male	Alive		False	No	0.0	Acinar cell carcinoma	Stage IA	17951.0	526.0	0	Valid
+TCGA-95-7039	54.0	-19981.0	female	Alive		False	No	-22.0	Adenocarcinoma, NOS	Stage IIB	19981.0	1272.0	0	Valid
+TCGA-95-7043	63.0	-23165.0	female	Dead	503.0	False	No	-1.0	Adenocarcinoma with mixed subtypes	Stage IA	23165.0	503.0	1	Valid
+TCGA-95-7562	71.0	-26000.0	male	Dead	87.0	False	No	-6.0	Adenocarcinoma, NOS	Stage IIA	26000.0	87.0	1	Valid
+TCGA-95-7567	61.0	-22437.0	male	Alive		False	No	28.0	Adenocarcinoma with mixed subtypes	Stage IIB	22437.0	568.0	0	Valid
+TCGA-95-7944	71.0	-26003.0	male	Alive		False	No	-1.0	Adenocarcinoma, NOS	Stage IA	26003.0	377.0	0	Valid
+TCGA-95-7947	67.0	-24752.0	male	Alive		False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IA	24752.0	477.0	0	Valid
+TCGA-95-7948	42.0	-15363.0	female	Alive		False	No	0.0	Adenocarcinoma with mixed subtypes	Stage IB	15363.0	476.0	0	Valid
+TCGA-95-8039	72.0	-26317.0	male	Alive		False	No	-2.0	Acinar cell carcinoma	Stage IA	26317.0	830.0	0	Valid
+TCGA-95-8494	67.0	-24773.0	male	Alive		False	Yes	71.0	Adenocarcinoma, NOS	Stage IIA	24773.0	84.0	0	Valid
+TCGA-95-A4VK	74.0	-27040.0	female	Alive		False	No	8.0	Adenocarcinoma with mixed subtypes	Stage IIIA	27040.0	651.0	0	Valid
+TCGA-95-A4VN	62.0	-22927.0	female	Alive		False	No	-4.0	Adenocarcinoma, NOS	Stage IIA	22927.0	553.0	0	Valid
+TCGA-95-A4VP	66.0	-24130.0	female	Alive		False	No	-2.0	Acinar cell carcinoma	Stage IIIA	24130.0	605.0	0	Valid
+TCGA-97-7546	76.0	-27913.0	female	Alive		False	No	945.0	Acinar cell carcinoma	Stage IA	27913.0	1285.0	0	Valid
+TCGA-97-7547	67.0	-24737.0	female	Alive		False	No	1435.0	Papillary adenocarcinoma, NOS	Stage IB	24737.0	1965.0	0	Valid
+TCGA-97-7552	70.0	-25578.0	male	Alive		False	No	1393.0	Bronchio-alveolar carcinoma, mucinous	Stage IB	25578.0	1932.0	0	Valid
+TCGA-97-7553	58.0	-21518.0	female	Alive		False	No	1332.0	Bronchiolo-alveolar carcinoma, non-mucinous	Stage IA	21518.0	1870.0	0	Valid
+TCGA-97-7554	83.0	-30327.0	female	Alive		False		218.0	Papillary adenocarcinoma, NOS	Stage IIIA	30327.0	775.0	0	Valid
+TCGA-97-7937	65.0	-23919.0	male	Alive		False	No	-10.0	Invasive micropapillary carcinoma	Stage IB	23919.0	564.0	0	Valid
+TCGA-97-7938	76.0	-27980.0	female	Dead	18.0	False	No	0.0	Bronchiolo-alveolar carcinoma, non-mucinous	Stage IA	27980.0	18.0	1	Valid
+TCGA-97-7941	72.0	-26298.0	female	Alive		False	No	-6.0	Acinar cell carcinoma	Stage IA	26298.0	484.0	0	Valid
+TCGA-97-8171	81.0	-29627.0	male	Alive		False	No	-20.0	Papillary adenocarcinoma, NOS	Stage IV	29627.0	568.0	0	Valid
+TCGA-97-8172	75.0	-27416.0	female	Alive		False	No	-10.0	Acinar cell carcinoma	Stage IB	27416.0	545.0	0	Valid
+TCGA-97-8174	67.0	-24725.0	male	Dead	164.0	False	No	-8.0	Papillary adenocarcinoma, NOS	Stage IIA	24725.0	164.0	1	Valid
+TCGA-97-8175	55.0	-20206.0	female	Alive		False	No	0.0	Solid carcinoma, NOS	Stage IB	20206.0	551.0	0	Valid
+TCGA-97-8176	63.0	-23170.0	male	Dead	468.0	False	No	-32.0	Acinar cell carcinoma	Stage IIIA	23170.0	468.0	1	Valid
+TCGA-97-8177	59.0	-21648.0	female	Alive		False	No	-8.0	Adenocarcinoma with mixed subtypes	Stage IB	21648.0	499.0	0	Valid
+TCGA-97-8179	72.0	-26305.0	male	Alive		False	No	0.0	Acinar cell carcinoma	Stage IA	26305.0	435.0	0	Valid
+TCGA-97-8547	78.0	-28801.0	female	Alive		False	No	0.0	Acinar cell carcinoma	Stage IIIA	28801.0	657.0	0	Valid
+TCGA-97-8552	55.0	-20331.0	female	Alive		False	No	-11.0	Bronchiolo-alveolar carcinoma, non-mucinous	Stage I	20331.0	626.0	0	Valid
+TCGA-97-A4LX	81.0	-29915.0	male	Alive		False	No	-27.0	Adenocarcinoma with mixed subtypes	Stage IB	29915.0	614.0	0	Valid
+TCGA-97-A4M0	60.0	-22206.0	female	Alive		False	No	-4.0	Adenocarcinoma with mixed subtypes	Stage IB	22206.0	652.0	0	Valid
+TCGA-97-A4M1	52.0	-19272.0	female	Alive		False	No	-10.0	Adenocarcinoma with mixed subtypes	Stage IA	19272.0	601.0	0	Valid
+TCGA-97-A4M2	66.0	-24313.0	male	Alive		False	No	-22.0	Adenocarcinoma with mixed subtypes	Stage IA	24313.0	624.0	0	Valid
+TCGA-97-A4M3	69.0	-25384.0	female	Alive		False	No	-13.0	Adenocarcinoma with mixed subtypes	Stage IA	25384.0	540.0	0	Valid
+TCGA-97-A4M5	83.0	-30665.0	male	Alive		False	No	-1.0	Adenocarcinoma with mixed subtypes	Stage IA	30665.0	634.0	0	Valid
+TCGA-97-A4M6	45.0	-16764.0	female	Alive		False	No	-18.0	Adenocarcinoma with mixed subtypes	Stage IA	16764.0	568.0	0	Valid
+TCGA-97-A4M7	74.0	-27062.0	male	Alive		False	No	-22.0	Adenocarcinoma with mixed subtypes	Stage IA	27062.0	629.0	0	Valid
+TCGA-99-7458	74.0	-27359.0	female	Alive		False	No	251.0	Bronchiolo-alveolar carcinoma, non-mucinous	Stage IIIA	27359.0	747.0	0	Valid
+TCGA-99-8025	72.0	-26634.0	female	Alive		False	No	427.0	Adenocarcinoma, NOS	Stage IIIA	26634.0	1060.0	0	Valid
+TCGA-99-8028	50.0	-18542.0	female	Alive		False	No	224.0	Adenocarcinoma, NOS	Stage IA	18542.0	1118.0	0	Valid
+TCGA-99-8032	61.0	-22635.0	male	Alive		False		-12.0	Adenocarcinoma, NOS	Stage IA	22635.0	44.0	0	Valid
+TCGA-99-8033	74.0	-27342.0	female	Dead	656.0	False	No	37.0	Adenocarcinoma, NOS	Stage IV	27342.0	656.0	1	Valid
+TCGA-99-AA5R	70.0	-25778.0	female	Alive		False	No	-7.0	Adenocarcinoma, NOS	Stage IA	25778.0	658.0	0	Valid
+TCGA-J2-8192	65.0	-23892.0	female	Alive		False	No	42.0	Adenocarcinoma, NOS	Stage IIA	23892.0	739.0	0	Valid
+TCGA-J2-8194	69.0	-25441.0	female	Alive		False	No	30.0	Adenocarcinoma with mixed subtypes	Stage IIB	25441.0	724.0	0	Valid
+TCGA-J2-A4AD	61.0	-22414.0	female	Dead	550.0	False	No	-26.0	Adenocarcinoma, NOS	Stage IA	22414.0	550.0	1	Valid
+TCGA-J2-A4AE	77.0	-28163.0	female	Alive		False	No	-13.0	Adenocarcinoma, NOS	Stage IA	28163.0	1079.0	0	Valid
+TCGA-J2-A4AG	66.0	-24224.0	female	Alive		False	No	-5.0	Adenocarcinoma, NOS	Stage IA	24224.0	988.0	0	Valid
+TCGA-L4-A4E5	48.0	-17680.0	female	Alive		False	No	0.0	Adenocarcinoma, NOS	Stage I	17680.0	578.0	0	Valid
+TCGA-L4-A4E6	67.0	-24631.0	male	Alive		False	No	0.0	Adenocarcinoma, NOS	Stage IA	24631.0	435.0	0	Valid
+TCGA-L9-A443	63.0	-23062.0	female	Dead	193.0	False	No	26.0	Adenocarcinoma, NOS	Stage IA	23062.0	193.0	1	Valid
+TCGA-L9-A444	60.0	-22202.0	female	Alive		False	No	0.0	Adenocarcinoma, NOS	Stage IA	22202.0	307.0	0	Valid
+TCGA-L9-A50W	75.0	-27414.0	male	Dead	442.0	False	No	148.0	Adenocarcinoma with mixed subtypes	Stage IIA	27414.0	442.0	1	Valid
+TCGA-L9-A5IP	40.0	-14681.0	female	Dead	58.0	False	No	43.0	Adenocarcinoma, NOS	Stage IV	14681.0	58.0	1	Valid
+TCGA-L9-A743	56.0	-20780.0	male	Alive		False	No	75.0	Adenocarcinoma, NOS	Stage IIA	20780.0	664.0	0	Valid
+TCGA-L9-A7SV	69.0	-25298.0	male	Alive		False	No	-1.0	Adenocarcinoma, NOS	Stage IIA	25298.0	565.0	0	Valid
+TCGA-L9-A8F4	64.0	-23617.0	female	Alive		False	No	56.0	Adenocarcinoma, NOS	Stage IB	23617.0	476.0	0	Valid
+TCGA-MN-A4N1	60.0	-21939.0	male	Alive		False	No	41.0	Adenocarcinoma, NOS	Stage IIA	21939.0	827.0	0	Valid
+TCGA-MN-A4N4	57.0	-20888.0	male	Alive		False	No	-10.0	Adenocarcinoma, NOS	Stage IA	20888.0	1175.0	0	Valid
+TCGA-MN-A4N5	63.0	-23257.0	male	Alive		False	Yes	56.0	Adenocarcinoma, NOS	Stage IA	23257.0	84.0	0	Valid
+TCGA-MP-A4SV	67.0	-24516.0	male	Dead	2620.0	False	No		Adenocarcinoma, NOS	Stage IB	24516.0	2620.0	1	Valid
+TCGA-MP-A4SW	53.0	-19640.0	male	Dead	1778.0	False	No		Adenocarcinoma, NOS	Stage IIB	19640.0	1778.0	1	Valid
+TCGA-MP-A4SY	61.0	-22448.0	male	Dead	1501.0	False	No		Adenocarcinoma, NOS	Stage IIB	22448.0	1501.0	1	Valid
+TCGA-MP-A4T4	68.0	-25052.0	female	Dead	2617.0	False	No		Adenocarcinoma, NOS	Stage IIB	25052.0	2617.0	1	Valid
+TCGA-MP-A4T6	76.0	-27993.0	female	Dead	1790.0	False	No		Adenocarcinoma, NOS	Stage IIIA	27993.0	1790.0	1	Valid
+TCGA-MP-A4T7	75.0	-27603.0	female	Dead	167.0	False	No		Adenocarcinoma, NOS	Stage IV	27603.0	167.0	1	Valid
+TCGA-MP-A4T8	68.0	-25069.0	male	Dead	161.0	False	No		Adenocarcinoma, NOS	Stage IIIA	25069.0	161.0	1	Valid
+TCGA-MP-A4T9	54.0	-19767.0	female	Dead	1265.0	False	No		Adenocarcinoma, NOS	Stage IIIA	19767.0	1265.0	1	Valid
+TCGA-MP-A4TA	75.0	-27513.0	female	Dead	950.0	False	No		Adenocarcinoma, NOS	Stage IA	27513.0	950.0	1	Valid
+TCGA-MP-A4TC	77.0	-28471.0	male	Dead	74.0	False	No		Adenocarcinoma, NOS	Stage IIIA	28471.0	74.0	1	Valid
+TCGA-MP-A4TD	71.0	-25983.0	male	Dead	307.0	False	No		Adenocarcinoma, NOS	Stage IIIA	25983.0	307.0	1	Valid
+TCGA-MP-A4TE	56.0	-20627.0	male	Dead	896.0	False	No		Adenocarcinoma, NOS	Stage IIA	20627.0	896.0	1	Valid
+TCGA-MP-A4TF	58.0	-21387.0	female	Dead	336.0	False	No		Adenocarcinoma, NOS	Stage IIA	21387.0	336.0	1	Valid
+TCGA-MP-A4TH	70.0	-25759.0	female	Alive		False	No	35.0	Adenocarcinoma, NOS	Stage IA	25759.0	741.0	0	Valid
+TCGA-MP-A4TI	72.0	-26565.0	male	Dead	429.0	False	No		Adenocarcinoma, NOS	Stage IIA	26565.0	429.0	1	Valid
+TCGA-MP-A4TJ	62.0	-22875.0	female	Dead	339.0	False	No		Signet ring cell carcinoma	Stage IA	22875.0	339.0	1	Valid
+TCGA-MP-A4TK	56.0	-20581.0	female	Dead	582.0	False	No		Adenocarcinoma, NOS	Stage IIB	20581.0	582.0	1	Valid
+TCGA-MP-A5C7	76.0	-28015.0	female	Alive		False	No	1515.0	Adenocarcinoma, NOS	Stage IB	28015.0	2248.0	0	Valid
+TCGA-NJ-A4YF	50.0	-18584.0	female	Alive		False	No	-16.0	Adenocarcinoma with mixed subtypes	Stage IA	18584.0	2161.0	0	Valid
+TCGA-NJ-A4YG	65.0	-23812.0	male	Alive		False	No	8.0	Adenocarcinoma with mixed subtypes	Stage IB	23812.0	2261.0	0	Valid
+TCGA-NJ-A4YI	87.0	-31867.0	female	Dead	4.0	False	No	-23.0	Acinar cell carcinoma	Stage IIIA	31867.0	4.0	1	Valid
+TCGA-NJ-A4YP	52.0	-19106.0	male	Alive		False	Yes	27.0	Adenocarcinoma with mixed subtypes	Stage IB	19106.0	50.0	0	Valid
+TCGA-NJ-A4YQ	69.0	-25427.0	female	Alive		False	No	4.0	Adenocarcinoma with mixed subtypes	Stage IA	25427.0	1432.0	0	Valid
+TCGA-NJ-A55A	76.0	-28022.0	female	Alive		False	Yes	-5.0	Acinar cell carcinoma	Stage IB	28022.0	15.0	0	Valid
+TCGA-NJ-A55O	56.0	-20628.0	female	Alive		False	Yes	-15.0	Mucinous adenocarcinoma	Stage IIA	20628.0	13.0	0	Valid
+TCGA-NJ-A55R	67.0	-24738.0	male	Alive		False	Yes	-5.0	Solid carcinoma, NOS	Stage IA	24738.0	603.0	0	Valid
+TCGA-NJ-A7XG	49.0	-18127.0	male	Alive		False	No	-35.0	Adenocarcinoma, NOS	Stage IIIA	18127.0	617.0	0	Valid
+TCGA-O1-A52J	74.0	-27223.0	female	Dead	1798.0	False	No		Adenocarcinoma, NOS	Stage IA	27223.0	1798.0	1	Valid
+TCGA-S2-AA1A	68.0	-24903.0	female	Alive		False	No	0.0	Bronchio-alveolar carcinoma, mucinous	Stage IA	24903.0	513.0	0	Valid
