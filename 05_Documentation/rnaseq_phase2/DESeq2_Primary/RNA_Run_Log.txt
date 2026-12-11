@@ -1,0 +1,7 @@
+RNA_Run_Log | mode = primary | date = 2026-10-14 12:36
+Design: ~ Group | contrast: Group, Tumor vs Normal (log2FC = log2(Tumor/Normal))
+Filter: rowSums(counts >= 10) >= 10 | significance: padj < 0.05 & |log2FC| >= 1
+Input: 60660 genes x 576 samples (517 Tumor, 59 Normal)
+Library size min / median / max: 18,001,906 / 43,527,208 / 103,673,396
+Genes before filter: 60660 | retained: 32157 | removed: 28503
+Genes tested: 32157 | significant (FDR<0.05, |log2FC|>=1): 10853 | up in Tumor: 7747 | down in Tumor: 3106
