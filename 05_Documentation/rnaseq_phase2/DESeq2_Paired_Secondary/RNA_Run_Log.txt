@@ -1,0 +1,8 @@
+RNA_Run_Log | mode = paired | date = 2026-10-15 11:39
+Design: ~ Case_ID + Group | contrast: Group, Tumor vs Normal (log2FC = log2(Tumor/Normal))
+Filter: rowSums(counts >= 10) >= 10 | significance: padj < 0.05 & |log2FC| >= 1
+Input: 60660 genes x 576 samples (517 Tumor, 59 Normal)
+Paired subset: 58 patients with both Tumor and Normal -> 116 samples
+Library size min / median / max: 19,143,672 / 34,659,635 / 103,673,396
+Genes before filter: 60660 | retained: 24930 | removed: 35730
+Genes tested: 24930 | significant (FDR<0.05, |log2FC|>=1): 6834 | up in Tumor: 2906 | down in Tumor: 3928
