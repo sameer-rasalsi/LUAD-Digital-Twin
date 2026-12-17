@@ -1,0 +1,6 @@
+=== STAGE 2: DEPMAP / CCLE LUAD CELL-LINE EXTRACTION QC ===
+Total DepMap models: 2554 | Filtered LUAD cell lines: 98
+RNA Expression LUAD Matrix: 87 cell lines x 19219 genes
+WGS Gene-Level CNV Matrix:  66 cell lines x 19340 genes
+Somatic Mutation Matrix:    90 cell lines x 14323 features
+LUAD Cell Lines with ALL 3 Omics (RNA + WGS CNV + MUT): 66

@@ -1,0 +1,25 @@
+=== STAGE 1: TCGA-LUAD HARMONIZED DATASET VALIDATION REPORT ===
+Harmonized Matrix Shape: 506 rows x 2022 columns
+Master Index Shape:      570 rows x 8 columns
+
+[1] Case_ID Checks:
+    - Duplicate Case_IDs: 0
+    - All 12-char TCGA IDs: True
+
+[2] Master Index Alignment:
+    - Expected 4-modality complete cases: 506
+    - Actual rows in harmonized matrix:   506
+    - Exact set match:                    True
+
+[3] Modality Breakdown & Missing Value Check:
+    - CLIN__    :   14 features | Missing (NaN): 564 | Inf: 0
+    - CNV__     :    6 features | Missing (NaN): 0 | Inf: 0
+    - MUT__     : 1001 features | Missing (NaN): 0 | Inf: 0
+    - RNA_VST__ : 1000 features | Missing (NaN): 0 | Inf: 0
+
+[4] Somatic Mutation Matrix Integrity:
+    - Gene binary columns: 1000 | Unique values: [np.int64(0), np.int64(1)]
+
+[5] Numeric Distribution Sanity Check:
+    - RNA_VST__ min=2.773, max=21.641
+    - CNV__     min=0.000, max=60274.000

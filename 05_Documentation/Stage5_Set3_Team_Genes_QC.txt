@@ -1,0 +1,6 @@
+=== STAGE 5 SET 3: TEAM BIOMARKER & HUB GENE INTEGRATION QC ===
+Juhi Top 100 Genes Loaded:       100
+Srishti Hub Genes Added:          19
+Updated Set 3 Matrix (DepMap):    64 cell lines x 47 features
+Updated Set 3 Matrix (TCGA):      506 patients   x 47 features
+Matched Genes Included (45):   ACTN2, ALK, APC, ARID1A, ARID1B, ASPM, ATM, ATR, BRAF, BRCA2, CDKN2A, CENPF, COL11A1, CPB2, CTNNB1, EGFR, FGFR3, GJB2, GREM1, KCNA4, KDR, KEAP1, KMT2C, KMT2D, KRAS, MET, MMP1, MMP11, MTOR, NF1, NKX2-1, NTRK3, PIK3CA, PTPRB, RB1, RBM10, RET, ROS1, SETD2, SFTPC, SMARCA4, SOX2, SPP1, STK11, TP53

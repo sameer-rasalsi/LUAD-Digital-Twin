@@ -1,0 +1,6 @@
+Tier_Number	Biomarker_Tier	Gene_Count	Percentage
+1	Tier_1_Consensus_GO_Reactome	893	13.08
+2	Tier_2_Consensus_Pathway	1465	21.47
+3	Tier_3_Consensus	2833	41.51
+4	Tier_4_Filtering_Robust	1625	23.81
+5	Tier_5_Analysis_B_Specific	9	0.13

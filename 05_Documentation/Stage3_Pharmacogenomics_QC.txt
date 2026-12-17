@@ -1,0 +1,18 @@
+=== STAGE 3: PHARMACOGENOMIC DRUG-RESPONSE STANDARDIZATION QC ===
+Input File: depmap_export_2026-12-14 16_51_09.883746.csv
+Total LUAD Cell Lines with >=1 Drug Measurement: 73 / 98
+Total Valid (Cell Line x Drug) AUC Records: 118995
+Total Unique Standardized Drug IDs Across Screens: 2145
+Wide AUC Matrix Shape: 73 cell lines x 2625 screen-drug features
+
+Breakdown by Screen Source:
+  - CTRP  : 55 LUAD cell lines |  545 unique drugs | 24573 valid AUC pairs | AUC range=[0.0669, 1.0000]
+  - GDSC1 : 61 LUAD cell lines |  315 unique drugs | 16301 valid AUC pairs | AUC range=[0.0296, 1.0000]
+  - GDSC2 : 61 LUAD cell lines |  286 unique drugs | 14898 valid AUC pairs | AUC range=[0.0302, 1.0000]
+  - PRISM : 51 LUAD cell lines | 1479 unique drugs | 63223 valid AUC pairs | AUC range=[0.0000, 1.0000]
+
+=== STAGE 3 ADD-ON: GDSC1 & GDSC2 LOG2(IC50) MERGE QC ===
+Total Valid Log2_IC50 Pairs Merged: 8753
+Wide Log2_IC50 Matrix Shape: 61 cell lines x 444 GDSC1/2 drug columns
+  - GDSC1: 5497 valid Log2_IC50 pairs | Both AUC & Log2_IC50 present: 5319
+  - GDSC2: 3256 valid Log2_IC50 pairs | Both AUC & Log2_IC50 present: 2970

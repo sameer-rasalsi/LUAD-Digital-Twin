@@ -1,0 +1,23 @@
+=== STAGE 5: MOLECULAR-DRUG INTEGRATION & MODULAR ML FEATURE MATRICES QC ===
+Set 1 (RNA-Only Cross-Domain):
+  - DepMap ML Matrix: 66 cell lines x 758 features (NaN=0)
+  - TCGA   ML Matrix: 506 patients   x 758 features (NaN=0)
+  - Exact Column Match: True
+
+Set 2 (Multi-Omics RNA + MUT Cross-Domain):
+  - DepMap ML Matrix: 64 cell lines x 1745 features (NaN=0)
+  - TCGA   ML Matrix: 506 patients   x 1745 features (NaN=0)
+  - Exact Column Match: True
+
+Set 2B (Full 3-Omics DepMap Benchmark RNA + MUT + CNV):
+  - DepMap ML Matrix: 51 cell lines x 2487 features (NaN=102)
+
+Set 3 (Biologically Selected LUAD Drivers & Pathways):
+  - DepMap ML Matrix: 64 cell lines x 33 features
+  - TCGA   ML Matrix: 506 patients   x 33 features
+  - Exact Column Match: True
+
+Aligned Drug-Response Targets (indexed on Set 1 66 LUAD cell lines):
+  - AUC Target Matrix:      66 cell lines x 2625 screen-drug targets
+  - Log2_IC50 Target Matrix: 66 cell lines x 444 GDSC1/2 targets
+  - Priority LUAD Drug Entries Cataloged: 84 screen-drug pairs across 40 unique priority drugs

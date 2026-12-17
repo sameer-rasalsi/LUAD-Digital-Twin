@@ -1,0 +1,21 @@
+=== STAGE 5B: DETERMINISTIC TRAIN / VALIDATION / TEST SPLITS QC ===
+Random Seed: 42 (Stratified by screen coverage & multi-omics completeness)
+Master Split Registry: D:\DigitalTwin_LUAD_Project\07_Phase3_Pharmacogenomics\03_processed_matrices\DepMap_LUAD_Master_Data_Splits.tsv
+Partitioned Matrices Folder: D:\DigitalTwin_LUAD_Project\07_Phase3_Pharmacogenomics\03_processed_matrices\data_splits
+
+Set 1 (RNA-Only, n = 66 LUAD cell lines) Partition Counts:
+  - Train     : 46 cell lines (69.7%)
+  - Validation: 10 cell lines (15.2%)
+  - Test      : 10 cell lines (15.2%)
+
+Set 2 & Set 3 (Multi-Omics RNA+MUT & Drivers, n = 64 LUAD cell lines) Partition Counts:
+  - Train     : 45 cell lines (70.3%)
+  - Validation:  9 cell lines (14.1%)
+  - Test      : 10 cell lines (15.6%)
+
+5-Fold Cross-Validation Fold Distribution (All 66 Set 1 Cell Lines):
+  - Fold 1: 14 cell lines
+  - Fold 2: 13 cell lines
+  - Fold 3: 13 cell lines
+  - Fold 4: 13 cell lines
+  - Fold 5: 13 cell lines

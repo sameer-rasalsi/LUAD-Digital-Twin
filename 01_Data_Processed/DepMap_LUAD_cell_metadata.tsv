@@ -1,0 +1,99 @@
+ModelID	PatientID	CellLineName	StrippedCellLineName	CCLEName	DepmapModelType	OncotreeLineage	OncotreePrimaryDisease	OncotreeSubtype	OncotreeCode	Sex	Age	PrimaryOrMetastasis	SampleCollectionSite	COSMICID	SangerModelID	WTSIMasterCellID	RRID
+ACH-000012	PT-NdspH5	HCC-827	HCC827	HCC827_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	39.0	Primary	lung	1240146.0	SIDM01067	354.0	CVCL_2063
+ACH-000021	PT-9p1WQv	NCI-H1693	NCIH1693	NCIH1693_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	55.0	Metastatic	lymph_node	687802.0	SIDM00742	634.0	CVCL_1488
+ACH-000029	PT-NdspH5	HCC-827-GR5	HCC827GR5	HCC827GR5_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	39.0	Primary	lung				CVCL_V622
+ACH-000030	PT-nDRyc6	PC-14	PC14	PC14_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	45.0	Primary	lung	753608.0	SIDM00237	198.0	CVCL_1640
+ACH-000033	PT-9p1WQv	NCI-H1819	NCIH1819	NCIH1819_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	55.0	Metastatic	lymph_node				CVCL_1497
+ACH-000062	PT-Rt0hf4	RERF-LC-MS	RERFLCMS	RERFLCMS_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male		Primary	lung	910931.0	SIDM00355	2051.0	CVCL_1655
+ACH-000066	PT-QxlnnP	HCC4006	HCC4006	HCC4006_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	50.0	Metastatic	pleural_effusion				CVCL_1269
+ACH-000109	PT-Zwpb82	NCI-H3255	NCIH3255	NCIH3255_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	52.0	Primary	lung		SIDM00046		CVCL_6831
+ACH-000121	PT-5S5Gmg	NCI-H2405	NCIH2405	NCIH2405_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	47.0	Metastatic	ascites	687821.0	SIDM00724	82.0	CVCL_1551
+ACH-000150	PT-H39843	HCC2935	HCC2935	HCC2935_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	39.0	Primary	pleural_effusion				CVCL_1265
+ACH-000161	PT-G4xjbZ	COR-L105	CORL105	CORL105_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male		Metastatic	pleural_effusion	906805.0	SIDM00513	22.0	CVCL_1138
+ACH-000264	PT-T9nCW5	Calu-6	CALU6	CALU6_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	61.0	Metastatic	pleural_effusion	724859.0	SIDM00921	1844.0	CVCL_0236
+ACH-000282	PT-tUaDvw	NCI-H1755	NCIH1755	NCIH1755_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	65.0	Metastatic	liver	908475.0	SIDM00738	1240.0	CVCL_1492
+ACH-000309	PT-9oyPuO	SK-LU-1	SKLU1	SKLU1_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	60.0	Primary	lung	909721.0	SIDM01108	233.0	CVCL_0629
+ACH-000311	PT-6IoG5q	NCI-H2122	NCIH2122	NCIH2122_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	46.0	Metastatic	pleural_effusion	722046.0	SIDM00702	1015.0	CVCL_1531
+ACH-000314	PT-HLJ5qp	HCC-2108	HCC2108	HCC2108_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	59.0	Primary	lung				CVCL_A352
+ACH-000327	PT-oKf5lW	NCI-H1395	NCIH1395	NCIH1395_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	55.0	Primary	lung	684681.0	SIDM00644	1826.0	CVCL_1467
+ACH-000337	PT-0fXDWz	NCI-H3122	NCIH3122	NCIH3122_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male		Primary	lung	1240190.0	SIDM00137	918.0	CVCL_5160
+ACH-000339	PT-IP75QA	HCC-461	HCC461	HCC461_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	69.0	Primary	lung				CVCL_5135
+ACH-000343	PT-6ukZx4	NCI-H522	NCIH522	NCIH522_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	58.0	Primary	lung	905944.0	SIDM00116	1224.0	CVCL_1567
+ACH-000379	PT-ZMox9l	NCI-H1781	NCIH1781	NCIH1781_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	66.0	Metastatic	pleural_effusion	1298350.0	SIDM00754	2228.0	CVCL_1494
+ACH-000392	PT-v3MIz8	Calu-3	CALU3	CALU3_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	25.0	Metastatic	pleural_effusion	687777.0	SIDM00922	219.0	CVCL_0609
+ACH-000414	PT-0Fp6tq	NCI-H1944	NCIH1944	NCIH1944_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	62.0	Metastatic	soft_tissue	1240185.0	SIDM00762	183.0	CVCL_1508
+ACH-000416	PT-YdBNCw	NCI-H838	NCIH838	NCIH838_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	59.0	Metastatic	lymph_node	910399.0	SIDM01150	484.0	CVCL_1594
+ACH-000447	PT-QmAMEj	NCI-H2228	NCIH2228	NCIH2228_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female		Primary	lung	687816.0	SIDM00729	1812.0	CVCL_1543
+ACH-000448	PT-3icxN1	NCI-H1666	NCIH1666	NCIH1666_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	50.0	Metastatic	pleural_effusion	908473.0	SIDM00743	958.0	CVCL_1485
+ACH-000451	PT-hZbJSf	NCI-H2085	NCIH2085	NCIH2085_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	45.0	Primary	lung	687812.0	SIDM00709	80.0	CVCL_1523
+ACH-000482	PT-G8tjyE	RERF-LC-KJ	RERFLCKJ	RERFLCKJ_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	78.0	Primary	lung	1298537.0	SIDM00356	960.0	CVCL_1654
+ACH-000496	PT-5umTu0	NCI-H1792	NCIH1792	NCIH1792_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	50.0	Metastatic	pleural_effusion	724868.0	SIDM00771	2122.0	CVCL_1495
+ACH-000521	PT-hEuGfg	NCI-H2030	NCIH2030	NCIH2030_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male		Metastatic	lymph_node	722045.0	SIDM00715	912.0	CVCL_1517
+ACH-000528	PT-id2eBb	ABC-1	ABC1	ABC1_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	47.0	Metastatic	pleural_effusion	906791.0	SIDM00494	1557.0	CVCL_1066
+ACH-000562	PT-TdkTP0	HCC-78	HCC78	HCC78_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	65.0	Metastatic	pleural_effusion	1290908.0	SIDM01068	639.0	CVCL_2061
+ACH-000575	PT-Gfa8CF	HCC-364	HCC364	HCC364_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	76.0	Primary	lung				CVCL_5134
+ACH-000578	PT-JbQXVN	HCC-1171	HCC1171	HCC1171_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	58.0	Primary	lung				CVCL_5126
+ACH-000587	PT-HkdFKw	NCI-H1975	NCIH1975	NCIH1975_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female		Primary	lung	924244.0	SIDM00759	1403.0	CVCL_1511
+ACH-000589	PT-KKsvGZ	NCI-H1437	NCIH1437	NCIH1437_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	60.0	Metastatic	pleural_effusion	687794.0	SIDM00734	800.0	CVCL_1472
+ACH-000590	PT-v8h3uk	NCI-H2073	NCIH2073	NCIH2073_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	47.0	Primary	lung		SIDM00757		CVCL_1521
+ACH-000638	PT-xglezn	NCI-H441	NCIH441	NCIH441_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	33.0	Metastatic	pericardial_effusion	908460.0	SIDM00925	1815.0	CVCL_1561
+ACH-000666	PT-ELrBOm	NCI-H1355	NCIH1355	NCIH1355_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	53.0	Metastatic	pleural_effusion	724866.0	SIDM00645	1780.0	CVCL_1464
+ACH-000667	PT-uY17tx	HCC-44	HCC44	HCC44_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	54.0	Primary	lung	1240145.0	SIDM01069	1247.0	CVCL_2060
+ACH-000675	PT-HfJpz7	NCI-H1734	NCIH1734	NCIH1734_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	56.0	Primary	lung	722058.0	SIDM00739	411.0	CVCL_1491
+ACH-000677	PT-Z9x3iF	SW 1573	SW1573	SW1573_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	44.0	Primary	lung	724878.0	SIDM01163	849.0	CVCL_1720
+ACH-000681	PT-cqv92I	A549	A549	A549_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	58.0	Primary	lung	905949.0	SIDM00903	369.0	CVCL_0023
+ACH-000706	PT-srkn4o	EKVX	EKVX	EKVX_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male		Primary	lung	905970.0	SIDM00119	322.0	CVCL_1195
+ACH-000712	PT-0H6Zc0	HCC-1833	HCC1833	HCC1833_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	69.0	Primary	lung				CVCL_5129
+ACH-000718	PT-8wDCNH	NCI-H2291	NCIH2291	NCIH2291_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male		Metastatic	lymph_node	724874.0	SIDM00728	917.0	CVCL_1546
+ACH-000733	PT-eGglPA	NCI-H1838	NCIH1838	NCIH1838_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female		Primary	lung	687807.0	SIDM00769	1690.0	CVCL_1499
+ACH-000744	PT-9tlxuS	NCI-H1623	NCIH1623	NCIH1623_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	58.0	Metastatic	lymph_node	687798.0	SIDM00747	1238.0	CVCL_1481
+ACH-000757	PT-kI5CjI	A427	A427	A427_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	52.0	Primary	lung	910851.0	SIDM00810	1839.0	CVCL_1055
+ACH-000766	PT-wZGKqJ	NCI-H1648	NCIH1648	NCIH1648_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	39.0	Metastatic	lymph_node	687799.0	SIDM00746	712.0	CVCL_1482
+ACH-000774	PT-lbbkFm	RERF-LC-Ad2	RERFLCAD2	RERFLCAD2_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male		Primary	lung				CVCL_1652
+ACH-000779	PT-nDRyc6	PC-9	PC9	PC9_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	45.0	Primary	lung		SIDM00236		CVCL_B260
+ACH-000781	PT-CKs1VS	NCI-H2023	NCIH2023	NCIH2023_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	26.0	Metastatic	lymph_node	1240187.0	SIDM00753	1266.0	CVCL_1515
+ACH-000785	PT-AOPcW9	NCI-H2126	NCIH2126	NCIH2126_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	65.0	Metastatic	haematopoietic_and_lymphoid_tissue		SIDM00775		CVCL_1532
+ACH-000787	PT-w7dxuB	LXF-289	LXF289	LXF289_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	62.0	Primary	lung	753592.0	SIDM00339	1175.0	CVCL_1394
+ACH-000791	PT-sAWSgy	RERF-LC-Ad1	RERFLCAD1	RERFLCAD1_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	70.0	Primary	lung				CVCL_1651
+ACH-000837	PT-9eMhTl	NCI-H322	NCIH322	NCIH322_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	52.0	Primary	lung		SIDM00117		CVCL_1556
+ACH-000841	PT-lYuNel	NCI-H2087	NCIH2087	NCIH2087_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	69.0	Metastatic	lymph_node	724834.0	SIDM00708	915.0	CVCL_1524
+ACH-000845	PT-LL5Hxl	NCI-H1373	NCIH1373	NCIH1373_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	56.0	Primary	lung				CVCL_1465
+ACH-000851	PT-klVvXs	MOR/CPR	MORCPR	MORCPR_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Unknown		Primary	lung				CVCL_2620
+ACH-000852	PT-9wHWAd	NCI-H1435	NCIH1435	NCIH1435_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	35.0	Primary	lung	1298347.0	SIDM00658	2119.0	CVCL_1470
+ACH-000860	PT-W8OaFq	NCI-H358	NCIH358	NCIH358_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male		Primary	lung	908465.0	SIDM00718	1691.0	CVCL_1559
+ACH-000861	PT-ExToNn	HOP-62	HOP62	HOP62_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	60.0	Primary	lung	905972.0	SIDM00133	1500.0	CVCL_1285
+ACH-000869	PT-JylhbS	NCI-H1568	NCIH1568	NCIH1568_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	48.0	Metastatic	lymph_node	1298348.0	SIDM00750	711.0	CVCL_1476
+ACH-000872	PT-CXILSG	HCC515	HCC515	HCC515_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	39.0	Primary	lung				CVCL_5136
+ACH-000875	PT-SrAh0r	NCI-H2347	NCIH2347	NCIH2347_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	54.0	Primary	lung	687820.0	SIDM00726	337.0	CVCL_1550
+ACH-000886	PT-bwPYLi	NCI-H2009	NCIH2009	NCIH2009_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	68.0	Metastatic	lymph_node	724873.0	SIDM00756	79.0	CVCL_1514
+ACH-000888	PT-JWHrxe	NCI-H1793	NCIH1793	NCIH1793_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	52.0	Primary	lung	908463.0	SIDM00755	934.0	CVCL_1496
+ACH-000892	PT-msHTlh	NCI-H1563	NCIH1563	NCIH1563_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male		Primary	lung	753600.0	SIDM00751	1402.0	CVCL_1475
+ACH-000893	PT-yo5QST	NCI-H1651	NCIH1651	NCIH1651_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	71.0	Primary	lung	910900.0	SIDM00744	1828.0	CVCL_1484
+ACH-000900	PT-rWMXJp	NCI-H23	NCIH23	NCIH23_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	51.0	Primary	lung	905942.0	SIDM00138	2108.0	CVCL_1547
+ACH-000916	PT-tMdDt6	NCI-H1573	NCIH1573	NCIH1573_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	35.0	Metastatic	soft_tissue	908472.0	SIDM00749	372.0	CVCL_1478
+ACH-000925	PT-xZ4Yje	DV-90	DV90	DV90_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	50.0	Metastatic	pleural_effusion				CVCL_1184
+ACH-000945	PT-0uFhp8	NCI-H650	NCIH650	NCIH650_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male		Metastatic	lung	722066.0	SIDM01124	1539.0	CVCL_1575
+ACH-000951	PT-Q9lcwL	NCI-H2342	NCIH2342	NCIH2342_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	55.0	Primary	lung	687819.0	SIDM00727	1814.0	CVCL_1549
+ACH-001088	PT-Qd4EkU	HLC-1	HLC1	HLC1_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Unknown		Metastatic	pleural_effusion				CVCL_5529
+ACH-001137	PT-v8h3uk	NCI-H1993	NCIH1993	NCIH1993_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	47.0	Metastatic	lymph_node	908476.0	SIDM00758	78.0	CVCL_1512
+ACH-001233	PT-whmZjB	VMRC-LCD	VMRCLCD	VMRCLCD_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male		Primary	lung	713869.0	SIDM00320	277.0	CVCL_1787
+ACH-001490	PT-gDQhpO	COR-L321	CORL321	CORL321_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	58.0	Primary	lung	1322213.0	SIDM00507	1484.0	CVCL_2414
+ACH-002089	PT-w6y5uu	201T	201T	201T_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	68.0	Primary	lung	1287381.0	SIDM00055	220.0	CVCL_X481
+ACH-002157	PT-pFzWyx	LC-2-ad	LC2AD	LC2AD_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	51.0	Metastatic	pleural_effusion	907786.0	SIDM00297	367.0	CVCL_1373
+ACH-002172	PT-9eMhTl	NCI-H322M	NCIH322M	NCIH322M_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	52.0		lung	905967.0	SIDM00117	34.0	CVCL_1557
+ACH-002184	PT-tDs036	PC-3 [JPC-3]	PC3JPC3	PC3JPC3_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	48.0		lung	1240202.0	SIDM00361	1809.0	CVCL_S982
+ACH-002333	PT-NdspH5	HCC-827-GR	HCC827GR	HCC827GR_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	39.0		lung				
+ACH-002337	PT-cqv92I	JHU-028	JHU028	JHU028_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	52.0	Primary	lung		SIDM00902		CVCL_5992
+ACH-002417	PT-PJ71CX	BT1009	BT1009	CCLFNEURO0015T_CENTRAL_NERVOUS_SYSTEM	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	66.0	Metastatic	brain				
+ACH-002491	PT-TyCNWE	NCI-H676B	NCIH676B	NCIH676B_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	63.0	Metastatic	pleural_effusion				CVCL_1578
+ACH-002497	PT-L1sEpb	NCI-H920	NCIH920	NCIH920_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	43.0	Primary	lung				CVCL_1599
+ACH-002522	PT-7B82nW	SNU-2292	SNU2292	SNU2292_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	39.0	Metastatic	pleural_effusion				CVCL_5036
+ACH-002526	PT-z0Yk96	SNU-1327	SNU1327	SNU1327_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	84.0	Metastatic	pleural_effusion				CVCL_5022
+ACH-002531	PT-GWa6kp	SNU-2535	SNU2535	SNU2535_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Female	57.0	Metastatic	pleural_effusion				CVCL_R756
+ACH-002650	PT-6fwwV7	ETCC-016	ETCC016	ETCC016_LUNG	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	53.0	Metastatic	pleural_effusion				CVCL_Y086
+ACH-003012	PT-cqv92I	A549_CRAF_KD	A549CRAFKD	A549H3_Lung	LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	58.0	Primary	lung				
+ACH-003720	PT-ap205u	HCM-WCMC-0749-C34	HCMWCMC0749C34		LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	72.0	Primary	lower_lung_lobe				
+ACH-003721	PT-pl7ndu	HCM-WCMC-0789-C34	HCMWCMC0789C34		LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	83.0	Primary	upper_lung_lobe				
+ACH-003880	PT-3wvy4g	CCLF_NEURO_0060_T	CCLFNEURO0060T		LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	73.0	Metastatic	brain				
+ACH-003881	PT-bovdQy	CCLF_LUPA_0009_T	CCLFLUPA0009T		LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	61.0	Metastatic	brain				
+ACH-003886	PT-fLBidK	CCLF_NEURO_0043_T	CCLFNEURO0043T		LUAD	Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma	LUAD	Male	49.0	Metastatic	brain				

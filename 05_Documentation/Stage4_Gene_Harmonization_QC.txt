@@ -1,0 +1,13 @@
+=== STAGE 4: GENE IDENTIFIER HARMONIZATION & CROSS-DOMAIN ALIGNMENT QC ===
+TCGA Ensembl IDs Mapped to HGNC:   1000 / 1000 (Unmapped: 0)
+TCGA-LUAD RNA genes (post-HGNC):   1000
+DepMap-LUAD RNA genes (post-HGNC): 19219
+Common RNA Gene Intersection:      758 / 1000 TCGA genes (75.8%)
+
+TCGA-LUAD MUT genes (post-HGNC):   1000
+DepMap-LUAD MUT genes (post-HGNC): 14322
+Common MUT Gene Intersection:      987 / 1000 TCGA genes (98.7%)
+
+DepMap CNV genes overlapping Common RNA Space: 742
+Z-Score Verification (TCGA mean=-0.0000, std=1.0000)
+Z-Score Verification (DepMap mean=-0.0000, std=1.0000)

@@ -1,0 +1,6 @@
+Biomarker_Tier	Upregulated	Downregulated	Total
+Tier_1_Consensus_GO_Reactome	365	528	893
+Tier_2_Consensus_Pathway	595	870	1465
+Tier_3_Consensus	1579	1254	2833
+Tier_4_Filtering_Robust	350	1275	1625
+Tier_5_Analysis_B_Specific	9	0	9

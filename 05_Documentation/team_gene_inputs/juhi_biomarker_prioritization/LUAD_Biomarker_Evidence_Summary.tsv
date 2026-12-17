@@ -1,0 +1,9 @@
+Evidence	Gene_Count
+Total primary DEGs	6825
+Filtering robust	6816
+Cross-method consensus	5191
+Pathway supported	3000
+GO supported	2875
+Reactome supported	1287
+GO and Reactome supported	1162
+Consensus and pathway supported	2358
